@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test FitoPharma - Esame</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #eee;
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            text-align: center;
+            color: #4ecca3;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        .subtitle {
+            text-align: center;
+            color: #888;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        .score-input {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+        .score-input label {
+            color: #aaa;
+            font-size: 0.9em;
+        }
+        .score-input input {
+            width: 80px;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            font-size: 1.2em;
+            text-align: center;
+            cursor: pointer;
+        }
+        .score-input input:focus {
+            outline: 2px solid #4ecca3;
+        }
+        button {
+            display: inline-block;
+            padding: 15px 40px;
+            font-size: 1.2em;
+            color: #1a1a2e;
+            background: linear-gradient(135deg, #4ecca3 0%, #2ad189 100%);
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(78, 204, 163, 0.3);
+            margin: 5px;
+        }
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(78, 204, 163, 0.4);
+        }
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+        .question-container {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-left: 4px solid #4ecca3;
+        }
+        .question-number {
+            color: #4ecca3;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: block;
+        }
+        .question-text {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+            color: #eee;
+        }
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .option {
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .option:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateX(5px);
+        }
+        .option.selected {
+            background: #4ecca3;
+            color: #1a1a2e;
+            font-weight: bold;
+        }
+        .option-input {
+            width: 30px;
+            height: 30px;
+            accent-color: #4ecca3;
+        }
+        .progress-bar {
+            width: 100%;
+            height: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #4ecca3 0%, #2ad189 100%);
+            border-radius: 10px;
+            transition: width 0.3s ease;
+        }
+        .result {
+            text-align: center;
+            padding: 40px;
+            background: rgba(78, 204, 163, 0.1);
+            border-radius: 15px;
+            border: 2px dashed #4ecca3;
+            display: none;
+        }
+        .result h2 {
+            color: #4ecca3;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        .score-display {
+            font-size: 3em;
+            font-weight: bold;
+            color: #4ecca3;
+        }
+        .score-label {
+            font-size: 1.5em;
+            color: #aaa;
+            margin-top: 10px;
+        }
+        .explanation {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: left;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .explanation h3 {
+            color: #888;
+            margin-bottom: 15px;
+        }
+        .explanation ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .explanation li {
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 0.95em;
+        }
+        .explanation li:last-child {
+            border-bottom: none;
+        }
+        .correct {
+            color: #27ae60;
+            font-weight: bold;
+        }
+        .incorrect {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        .target-score {
+            display: inline-block;
+            padding: 5px 15px;
+            background: rgba(78, 204, 163, 0.2);
+            border-radius: 20px;
+            font-size: 1.1em;
+            margin-left: 10px;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 15px;
+            }
+            h1 {
+                font-size: 1.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Test FitoPharma<span class="target-score">Punteggio: <span id="current-target">20-60</span></span></h1>
+        <p class="subtitle">Esame di abilitazione all'acquisto e all'utilizzo di prodotti fitosanitari</p>
+
+        <div class="score-input">
+            <label for="min-score">Punteggio minimo:</label>
+            <input type="number" id="min-score" min="20" max="50" value="20">
+            <label for="max-score">Punteggio massimo:</label>
+            <input type="number" id="max-score" min="30" max="60" value="60">
+            <button onclick="startTest()">Inizia il Test</button>
+        </div>
+
+        <div id="test-area">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+            </div>
+
+            <div id="question-container" class="question-container">
+                <span class="question-number" id="question-number"></span>
+                <div class="question-text" id="question-text"></div>
+                <div class="options" id="options"></div>
+                <div style="display: flex; justify-content: center; gap: 10px; margin-top: 20px;">
+                    <button class="" onclick="prevQuestion()">Precedente</button>
+                    <button class="" onclick="nextQuestion()">Avanti</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="result" class="result">
+            <h2>Risultato del Test</h2>
+            <div class="score-display" id="final-score"></div>
+            <div class="score-label">su <span id="max-possible">60</span> punti teorici</div>
+            <p style="color: #aaa; margin-top: 15px;">Le risposte corrette sono state segnate in <span class="correct">verde</span>, quelle errate in <span class="incorrect">rosso</span></p>
+            <div class="explanation">
+                <h3>Risposte corrette:</h3>
+                <ul id="correct-answers-list"></ul>
+            </div>
+            <button onclick="restartTest()" style="margin-top: 20px;">Rifai il Test</button>
+        </div>
+    </div>
+
+    <script>
+        let allQuestions = [];
+        let selectedQuestions = [];
+        let currentQuestionIndex = 0;
+        let userAnswers = [];
+        let targetMinScore = 20;
+        let targetMaxScore = 60;
+
+        // Carica le domande da file JSON separato
+        function loadQuestions() {
+            return fetch('domande.json')
+                .then(response => response.json())
+                .then(data => {
+                    allQuestions = JSON.parse(JSON.stringify(data));
+                })
+                .catch(error => {
+                    console.error('Errore nel caricamento domande:', error);
+                    // Usa domande di fallback
+                    allQuestions = getFallbackQuestions();
+                });
+        }
+
+        // Domande di fallback (nel file stesso)
+        function getFallbackQuestions() {
+            return [
+                {"numero": 1, "testo": "Attraverso quali vie può avvenire un'intossicazione acuta?", "a": "Solamente per ingestione", "b": "Attraverso la pelle, per ingestione e attraverso l'apparato respiratorio", "c": "Solamente attraverso la pelle", "risposta": "B", "punteggio": 2},
+                {"numero": 2, "testo": "Al termine dei trattamenti cosa occorre fare prima di mangiare, bere, fumare o compiere atti fisiologici?", "a": "Nel caso in cui siano stati distribuiti prodotti poco tossici non occorre adottare alcuna precauzione", "b": "Togliersi sempre i DPI, gli indumenti contaminati e lavarsi accuratamente possibilmente facendo una doccia", "c": "Lasciare trascorrere alcune ore prima di mangiare, bere, fumare", "risposta": "B", "punteggio": 1},
+                {"numero": 3, "testo": "Usando prodotti fitosanitari, se capita di bagnarsi con la nube irrorante, quali precauzioni bisogna seguire?", "a": "È sufficiente cambiarsi gli indumenti protettivi", "b": "Sospendere il lavoro, lavarsi accuratamente e cambiarsi gli indumenti", "c": "Spogliarsi ed asciugarsi con un panno asciutto", "risposta": "B", "punteggio": 1},
+                {"numero": 4, "testo": "Come si deve comportare l'operatore al termine di ogni trattamento?", "a": "Lavarsi le mani", "b": "Spogliarsi e lavarsi abbondantemente con acqua e sapone (possibilmente doccia)", "c": "Nessuna precauzione perché al termine dei trattamenti non si corre alcun pericolo", "risposta": "B", "punteggio": 1},
+                {"numero": 5, "testo": "Quale manutenzione richiede la maschera che viene usata durante i trattamenti?", "a": "Bisogna lavare accuratamente il filtro", "b": "Bisogna svitare il filtro, lavare la parte portante dopo l'uso e sostituire il filtro seguendo le indicazioni del produttore", "c": "Deve essere revisionata almeno una volta all'anno e il filtro deve essere sostituito ogni volta.", "risposta": "B", "punteggio": 3},
+                {"numero": 6, "testo": "Cosa deve fare l'utilizzatore di una maschera con filtro 'antigas' efficace contro i vapori organici?", "a": "Sostituire il filtro alla data di scadenza", "b": "Se il filtro non è mai stato usato non è necessario sostituirlo alla data di scadenza", "c": "Verificare la tenuta della maschera alla scadenza del filtro", "risposta": "A", "punteggio": 2},
+                {"numero": 7, "testo": "L'utilizzatore di un facciale filtrante con filtro 'antipolvere-antigas'... ", "a": "è inutile che si accerti della data di scadenza", "b": "deve verificare che sia adeguato al rischio e, se il filtro è già stato usato, accertarsi che sia stato conservato correttamente", "c": "deve solo accertarsi che il filtro sia integro", "risposta": "B", "punteggio": 1},
+                {"numero": 8, "testo": "Un utilizzatore con barba quale DPI deve utilizzare per la protezione delle vie respiratorie?", "a": "Semimaschera", "b": "Casco", "c": "Maschera in tessuto non tessuto", "risposta": "B", "punteggio": 2},
+                {"numero": 9, "testo": "Durante il trasporto dei prodotti fitosanitari acquistati è necessario disporre di Dispositivi di Protezione Individuale?", "a": "Sì, perché in caso di rottura delle confezioni e/o sversamenti è necessario indossare i DPI", "b": "Solo se si sono acquistati prodotti fitosanitari sfusi", "c": "Mai, perché la fase di trasporto non rientra tra quelle a rischio di contatto con il prodotto fitosanitario", "risposta": "A", "punteggio": 2},
+                {"numero": 10, "testo": "Con quale colore è contrassegnato un filtro per vapori organici?", "a": "Marrone", "b": "Grigio", "c": "Verde", "risposta": "A", "punteggio": 3},
+                {"numero": 11, "testo": "Quale colore e quale lettera identificano un filtro per polveri?", "a": "Bianco A", "b": "Bianco P", "c": "Marrone A", "risposta": "B", "punteggio": 3},
+                {"numero": 12, "testo": "Nel caso di utilizzo dei filtri combinati per polveri e vapori organici, questi come devono essere posizionati?", "a": "È indifferente", "b": "Sul corpo della maschera deve essere montato il filtro per polveri e sul filtro per polveri deve essere montato il filtro per vapori organici", "c": "Sul corpo della maschera deve essere montato il filtro per vapori organici e sul filtro per vapori organici deve essere montato il filtro per polveri", "risposta": "C", "punteggio": 3},
+                {"numero": 13, "testo": "Cosa indicano i numeri posti nei filtri dopo la lettera che li contraddistingue (es. A1, P2, A2P2)?", "a": "Indicano la classe di appartenenza e nel caso dei filtri antivapori identificano la quantità di contaminante che il filtro non è in grado di adsorbire", "b": "Nei filtri antipolvere forniscono l'indicazione dei tempi di saturazione del filtro", "c": "Indicano il grado di efficienza e nel caso dei filtri antivapori identificano la capacità filtrante", "risposta": "C", "punteggio": 3},
+                {"numero": 14, "testo": "In caso di trattamenti in serra non provvista di impianto di irrorazione automatico, quali mezzi di protezione individuale delle vie respiratorie è opportuno utilizzare?", "a": "Casco elettroventilato", "b": "Mascherina facciale filtrante", "c": "Maschera con facciale completo", "risposta": "A", "punteggio": 1},
+                {"numero": 15, "testo": "Come è consigliabile che sia la tuta protettiva degli addetti ai trattamenti?", "a": "Di fattura comune, preferibilmente in tessuto in modo da essere traspirante ed evitare l'eccessiva sudorazione dell'operatore", "b": "Impermeabile e possibilmente in due pezzi in modo da agevolare i movimenti durante il lavoro", "c": "In materiale specchio e adatta allo stato fisico del prodotto chimico utilizzato (gassoso, liquido o solido), alla quantità utilizzata e alla pressione di utilizzo", "risposta": "C", "punteggio": 1}
+            ];
+        }
+
+        function selectQuestions() {
+            const minScore = parseInt(document.getElementById('min-score').value);
+            const maxScore = parseInt(document.getElementById('max-score').value);
+
+            targetMinScore = minScore;
+            targetMaxScore = maxScore;
+
+            document.querySelector('.target-score').innerHTML = `Punteggio: <span id="current-target">${minScore}-${maxScore}</span>`;
+
+            selectedQuestions = [];
+            userAnswers = [];
+
+            // Algoritmo per selezionare 20 domande con punteggio nel range
+            let attempts = 0;
+            const maxAttempts = 5000;
+
+            while (attempts < maxAttempts) {
+                attempts++;
+
+                // Shuffle le domande
+                const shuffled = [...allQuestions].sort(() => Math.random() - 0.5);
+
+                // Troviamo 20 domande con punteggio nel range
+                let candidate = shuffled.slice(0, 20);
+                let totalScore = candidate.reduce((sum, q) => sum + q.punteggio, 0);
+
+                if (totalScore >= minScore && totalScore <= maxScore) {
+                    selectedQuestions = candidate;
+                    return true;
+                }
+            }
+
+            // Se non troviamo, accettiamo l'ultima selezione
+            const shuffled = [...allQuestions].sort(() => Math.random() - 0.5);
+            selectedQuestions = shuffled.slice(0, 20);
+            alert('Attenzione: il punteggio del test potrebbe non rientrare nel range specificato. Ritenta.');
+            return true;
+        }
+
+        function showQuestion() {
+            const q = selectedQuestions[currentQuestionIndex];
+
+            document.getElementById('question-number').textContent = `Domanda ${currentQuestionIndex + 1}/20`;
+            document.getElementById('question-text').textContent = q.testo;
+
+            const optionsDiv = document.getElementById('options');
+            optionsDiv.innerHTML = '';
+
+            const options = [
+                { label: 'a', text: q.a },
+                { label: 'b', text: q.b },
+                { label: 'c', text: q.c }
+            ];
+
+            options.forEach(opt => {
+                const optEl = document.createElement('div');
+                optEl.className = 'option';
+                optEl.innerHTML = `
+                    <input type="checkbox" class="option-input" id="opt-${opt.label}" data-letter="${opt.label}">
+                    <label for="opt-${opt.label}">${opt.text}</label>
+                `;
+                optionsDiv.appendChild(optEl);
+            });
+
+            const progress = ((currentQuestionIndex) / 20) * 100;
+            document.getElementById('progress-fill').style.width = progress + '%';
+        }
+
+        function nextQuestion() {
+            const checked = document.querySelector('#options input:checked');
+            if (!checked) {
+                alert('Seleziona una risposta prima di andare avanti');
+                return;
+            }
+
+            const selectedLetter = checked.dataset.letter;
+            userAnswers[currentQuestionIndex] = {
+                questionIndex: currentQuestionIndex,
+                selected: selectedLetter,
+                correct: selectedQuestions[currentQuestionIndex].risposta
+            };
+
+            currentQuestionIndex++;
+
+            if (currentQuestionIndex < 20) {
+                showQuestion();
+            } else {
+                showResult();
+            }
+        }
+
+        function prevQuestion() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                showQuestion();
+            }
+        }
+
+        function showResult() {
+            document.getElementById('test-area').style.display = 'none';
+
+            let totalScore = 0;
+
+            userAnswers.forEach(ua => {
+                if (ua.selected === ua.correct) {
+                    const q = selectedQuestions[ua.questionIndex];
+                    totalScore += q.punteggio;
+                }
+            });
+
+            document.getElementById('final-score').textContent = totalScore;
+            document.getElementById('max-possible').textContent = 60;
+
+            const ul = document.getElementById('correct-answers-list');
+            ul.innerHTML = '';
+
+            userAnswers.forEach((ua, i) => {
+                const li = document.createElement('li');
+                const q = selectedQuestions[i];
+                const className = ua.selected === ua.correct ? 'correct' : 'incorrect';
+                let text = `Domanda ${i + 1}: la risposta è <span class="${className}">${ua.correct}</span>`;
+                if (ua.selected !== ua.correct) {
+                    text += ` - Hai scritto <strong>${ua.selected}</strong>`;
+                }
+                li.innerHTML = text;
+                ul.appendChild(li);
+            });
+
+            document.getElementById('result').style.display = 'block';
+        }
+
+        function restartTest() {
+            document.getElementById('result').style.display = 'none';
+            document.getElementById('test-area').style.display = 'block';
+            document.getElementById('start-btn').style.display = 'inline-block';
+        }
+
+        // Inizializzazione
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('test-area').style.display = 'none';
+            document.getElementById('result').style.display = 'none';
+            loadQuestions().then(() => {
+                console.log('Domande caricate:', allQuestions.length);
+            });
+        });
+    </script>
+</body>
+</html>

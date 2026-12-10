@@ -1,0 +1,3179 @@
+[
+  {
+    "numero": 1,
+    "testo": "Al termine dei trattamenti cosa occorre fare prima di mangiare, bere, fumare o compiere atti fisiologici?",
+    "a": "Nel caso in cui siano stati distribuiti prodotti poco tossici non occorre adottare alcuna precauzione",
+    "b": "Togliersi sempre i DPI, gli indumenti contaminati e lavarsi accuratamente possibilmente facendo una doccia",
+    "c": "Lasciar trascorrere alcune ore prima di mangiare, bere, fumare",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 2,
+    "testo": "Usando prodotti fitosanitari, se capita di bagnarsi con la nube irrorante, quali precauzioni bisogna seguire?",
+    "a": "È sufficiente cambiarsi gli indumenti protettivi",
+    "b": "Sospendere il lavoro, lavarsi accuratamente e cambiarsi gli indumenti",
+    "c": "Spogliarsi ed asciugarsi con un panno asciutto",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 3,
+    "testo": "Come si deve comportare l’operatore al termine di ogni trattamento?",
+    "a": "Lavarsi le mani",
+    "b": "Spogliarsi e lavarsi abbondantemente con acqua e sapone (possibilmente doccia)",
+    "c": "Nessuna precauzione perché al termine dei trattamenti non si corre alcun pericolo",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 4,
+    "testo": "Quale manutenzione richiede la maschera che viene usata durante i trattamenti?",
+    "a": "Bisogna lavare accuratamente il filtro",
+    "b": "Bisogna svitare il filtro, lavare la parte portante dopo l’uso e sostituire il filtro seguendo le indicazioni del produttore",
+    "c": "Deve essere revisionata almeno una volta all’anno e il filtro deve essere sostituito ogni volta.",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 5,
+    "testo": "Cosa deve fare l’utilizzatore di una maschera con filtro “antigas” efficace contro i vapori organici?",
+    "a": "Sostituire il filtro alla data di scadenza",
+    "b": "Se il filtro non è mai stato usato non è necessario sostituirlo alla data di scadenza",
+    "c": "Verificare la tenuta della maschera alla scadenza del filtro",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 6,
+    "testo": "Un utilizzatore con barba quale DPI deve utilizzare per la protezione delle vie respiratorie?",
+    "a": "Semimaschera",
+    "b": "Casco",
+    "c": "Maschera in tessuto non tessuto",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 7,
+    "testo": "Durante il trasporto dei prodotti fitosanitari acquistati è necessario disporre di Dispositivi di Protezione Individuale?",
+    "a": "Sì, perché in caso di rottura delle confezioni e/o sversamenti è necessario indossare i DPI",
+    "b": "Solo se si sono acquistati prodotti fitosanitari sfusi",
+    "c": "Mai, perché la fase di trasporto non rientra tra quelle a rischio di contatto con il prodotto fitosanitario",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 8,
+    "testo": "Con quale colore è contrassegnato un filtro per vapori organici?",
+    "a": "Marrone",
+    "b": "Grigio",
+    "c": "Verde",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 9,
+    "testo": "Quale colore e quale lettera identificano un filtro per polveri?",
+    "a": "Bianco A",
+    "b": "Bianco P",
+    "c": "Marrone A",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 10,
+    "testo": "Nel caso di utilizzo dei filtri combinati per polveri e vapori organici, questi come devono essere posizionati?",
+    "a": "È indifferente",
+    "b": "Sul corpo della maschera deve essere montato il filtro per polveri e sul filtro per polveri deve essere montato il filtro per vapori organici",
+    "c": "Sul corpo della maschera deve essere montato il filtro per vapori organici e sul filtro per vapori organici deve essere montato il filtro per polveri",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 11,
+    "testo": "Cosa indicano i numeri posti nei filtri dopo la lettera che li contraddistingue (es. A1, P2, A2P2)?",
+    "a": "Indicano la classe di appartenenza e nel caso dei filtri antivapori identificano la quantità di contaminante che il filtro non è in grado di adsorbire",
+    "b": "Nei filtri antipolvere  forniscono l'indicazione dei tempi di saturazione del filtro",
+    "c": "Indicano il grado di efficienza e nel caso dei filtri antivapori identificano la capacità filtrante",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 12,
+    "testo": "Come è consigliabile che sia la tuta protettiva degli addetti ai trattamenti?",
+    "a": "Di fattura comune, preferibilmente in tessuto in modo da essere traspirante ed evitare l’eccessiva sudorazione dell’operatore",
+    "b": "Impermeabile e possibilmente in due pezzi in modo da agevolare i movimenti durante il lavoro",
+    "c": "In materiale speciale e adatta allo stato fisico del prodotto chimico utilizzato (gassoso, liquido o solido), alla quantità utilizzata e alla pressione di utilizzo",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 13,
+    "testo": "Relativamente ai DPI per la protezione del corpo, quale delle seguenti affermazioni è corretta?",
+    "a": "Le tute di Tipo 1 sono quelle con minor grado di protezione.",
+    "b": "Generalmente per le più comuni pratiche fitoiatriche è sufficiente l’impiego di una tuta di Tipo 2",
+    "c": "Generalmente per le più comuni pratiche fitoiatriche è sufficiente l’impiego di una tuta con grado di protezione di Tipo 3, 4, 5, 6",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 14,
+    "testo": "Durante l’impiego dei prodotti fitosanitari, quali sono i guanti più comunemente impiegati?",
+    "a": "Gomma nitrilica",
+    "b": "Gomma nitrilica rivestiti internamente in cotone rigorosamente di III categoria",
+    "c": "Compatibilmente con quanto rilevato durante la valutazione del rischio i guanti sono generalmente in gomma nitrilica e neoprene",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 15,
+    "testo": "Durante l’esecuzione di un trattamento a mezzo di trattrice non cabinata, gli occhiali protettivi devono essere indossati:",
+    "a": "nei casi in cui non siano usati il casco, la maschera con facciale completo o la visiera;",
+    "b": "non vanno mai indossati",
+    "c": "solo in caso di distribuzione di prodotti fitosanitari irritanti per gli occhi",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 16,
+    "testo": "Nei trattori, la cabina pressurizzata con sistema di filtraggio idoneo:",
+    "a": "è un dispositivo di protezione individuale",
+    "b": "non è un dispositivo di protezione collettiva",
+    "c": "è un dispositivo di protezione collettiva",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 17,
+    "testo": "Non rispettando le norme sull’uso dei prodotti fitosanitari a quali rischi si sottopone l’operatore?",
+    "a": "Nessun inconveniente",
+    "b": "Intossicazione acuta o cronica",
+    "c": "Solo lievi disturbi",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 18,
+    "testo": "E’ opportuno che una donna in gestazione o in allattamento collabori ai trattamenti?",
+    "a": "Sì, se vengono utilizzati prodotti fitosanitari autorizzati in agricoltura biologica",
+    "b": "Sì, se provvista di dispositivi di protezione individuali",
+    "c": "No, in nessun caso",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 19,
+    "testo": "I prodotti fitosanitari sono suscettibili ad incendiarsi e, comunque, possono bruciare?",
+    "a": "No, è un rischio non riportato in etichetta",
+    "b": "Sì, ma solo i liquidi preparati con solventi come lo xilolo",
+    "c": "Sì, alcuni possono autoincendiarsi, e comunque moltissimi possono bruciare se innescati",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 20,
+    "testo": "I DPI che appartengono alla 3A categoria",
+    "a": "sono quelli che offrono garanzie di protezioni maggiori in termini di sicurezza ma che non sono sottoposti a prove di resistenza",
+    "b": "sono quelli che presentano maggiore resistenza al rischio di abrasione",
+    "c": "sono quelli di progettazione complessa destinati a salvaguardare dai rischi di morte o di lesioni gravi e di carattere permanente, riconoscibili dalla marcatura CE",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 21,
+    "testo": "Relativamente alla gestione dei DPI",
+    "a": "il lavoratore deve prevedere luoghi in cui riporre gli stessi cosicché da garantire una corretta pulizia",
+    "b": "il lavoratore deve provvedere alla corretta custodia e manutenzione secondo le indicazioni fornite dal datore di lavoro e riporli in luoghi idonei e dotati di attrezzature adeguate (spogliatoi e armadietti).",
+    "c": "il lavoratore deve riporli appesi in luogo fresco e riparato",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 22,
+    "testo": "Considerato che i DPI utilizzati dagli addetti ai trattamenti fitosanitari rientrano tra i DPI 3A categoria, il datore di lavoro deve anche:",
+    "a": "sottoporre i lavoratori a corsi di formazione e informazione e addestramento",
+    "b": "sottoporre i lavoratori a corsi di formazione, informazione e sorveglianza sanitaria",
+    "c": "sottoporre i lavoratori a corsi di formazione, informazione",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 23,
+    "testo": "Quali sono le problematiche a cui occorre dare priorità durante la predisposizione del locale dei prodotti fitosanitari?",
+    "a": "Prevedere idonei DPI da utilizzarsi durante l’utilizzo dei prodotti fitosanitari",
+    "b": "Prevenire la contaminazione dei corpi idrici e dei lavoratori addetti.",
+    "c": "Prevenire la contaminazione dei corpi idrici e della rete fognaria e prevedere misure di sicurezza per la protezione dell’operatore e delle persone che lo circondano.",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 24,
+    "testo": "Quali sono i Requisiti Essenziali di Sicurezza (RES) che l’utilizzatore dei DPI deve verificare?",
+    "a": "La presenza della dichiarazione di conformità, della nota informativa e della marcatura CE sia sul DPI che sull’imballaggio",
+    "b": "La presenza della dichiarazione di conformità",
+    "c": "La presenza della nota informativa",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 25,
+    "testo": "Quale fra queste è la situazione più sicura per eseguire la preparazione della miscela e il riempimento del serbatoio?",
+    "a": "Su una piazzola appositamente predisposta.",
+    "b": "Ovunque, basta impiegare adeguati accorgimenti per evitare la contaminazione delle fonti di acqua con i prodotti fitosanitari.",
+    "c": "Nel luogo più vicino possibile al campo da trattare",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 26,
+    "testo": "In quali fasi dell’impiego dei prodotti fitosanitari occorre indossare i DPI ?",
+    "a": "Acquisto e trasporto, miscelazione/riempimento, applicazione e pulizia",
+    "b": "Miscelazione/riempimento, applicazione e conservazione",
+    "c": "Miscelazione/riempimento ed eventuale attività di controllo in campo nel tempo di rientro",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 27,
+    "testo": "Che cosa indicano le frasi H in una etichetta?",
+    "a": "Il livello di pericolo di un prodotto fitosanitario",
+    "b": "I consigli di prudenza da adottare durante l’uso dei prodotti fitosanitari",
+    "c": "Il livello di rischio collegato all’utilizzo del prodotto fitosanitario",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 28,
+    "testo": "Soffiare dentro gli ugelli di distribuzione otturati, è corretto?",
+    "a": "No, in nessun caso, per il grave rischio di intossicazione",
+    "b": "Sì, ma solo se non si usano prodotti pericolosi per ingestione",
+    "c": "Sì, a condizione che si utilizzino i DPI",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 29,
+    "testo": "Che cosa indicano le frasi P in una etichetta?",
+    "a": "I consigli di prudenza per prevenire gli effetti nocivi conseguenti all’impiego di un prodotto fitosanitario",
+    "b": "Il livello di pericolo di un prodotto fitosanitario",
+    "c": "Il divieto di utilizzare il prodotto in pieno campo",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 30,
+    "testo": "Cosa si deve fare nel caso in cui il prodotto fitosanitario entri in contatto con gli occhi dell’operatore?",
+    "a": "Attenersi a quanto riportato nella scheda di sicurezza",
+    "b": "Mettere il collirio",
+    "c": "Attenersi a quanto riportato nella etichetta",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 31,
+    "testo": "Quali rischi può comportare l’ingestione di alcolici durante i trattamenti con prodotti fitosanitari?",
+    "a": "Nessun rischio",
+    "b": "Interazione tossica fra alcol etilico e prodotto fitosanitario",
+    "c": "Disturbi gastroenterici",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 32,
+    "testo": "Quali provvedimenti immediati occorre adottare se durante i trattamenti con prodotti fitosanitari compaiono chiazze cutanee (arrossamenti della pelle e bolle)?",
+    "a": "Il soggetto si deve allontanare dalla fonte di contaminazione e lavare accuratamente le superfici cutanee interessate con acqua e sapone neutro",
+    "b": "Il soggetto deve cospargere immediatamente le superfici cutanee interessate con una pomata medicata",
+    "c": "Il soggetto deve lavare le parti cutanee interessate con alcol",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 33,
+    "testo": "In caso di trattamenti in presenza dei corsi d’acqua, per evitare di contaminarli, è necessario:",
+    "a": "salvo specifiche indicazioni previste dalle normative, rispettare la distanza indicata in etichetta",
+    "b": "trattare fino al bordo dell’acqua",
+    "c": "non effettuare trattamenti",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 34,
+    "testo": "I trattamenti con prodotti fitosanitari possono essere dannosi per le api?",
+    "a": "No, se si usano insetticidi per contatto",
+    "b": "Sì, sempre",
+    "c": "Sì, se nella coltura trattata è presente melata",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 35,
+    "testo": "Sono consentiti i trattamenti con prodotti fitosanitari tossici per le api durante il periodo della fioritura della coltura?",
+    "a": "Sì, ma solo su colture non visitate dalle api (come, ad esempio, il frumento)",
+    "b": "Sì, ad esclusione dei frutteti",
+    "c": "No, in nessun caso",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 36,
+    "testo": "E’ permesso prelevare acqua dai fossi o dai canali direttamente con mezzi irroranti?",
+    "a": "No",
+    "b": "Sì, purché si lavi prima dell’uso il tubo aspirante",
+    "c": "Sì, utilizzando tecniche o dispositivi idonei ad evitare la contaminazione della fonte idrica",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 37,
+    "testo": "Il produttore dei rifiuti:",
+    "a": "è responsabile degli stessi fino al momento dell’accettazione da parte dell’impianto di destinazione",
+    "b": "è responsabile degli stessi fino alla consegna alla ditta specializzata",
+    "c": "può avvalersi di una ditta specializzata e non avere più responsabilità",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 38,
+    "testo": "Per evitare danni alle api è vietato effettuare trattamenti insetticidi in un frutteto:",
+    "a": "quando la vegetazione sottostante è in fioritura",
+    "b": "prima della fioritura del frutteto in assenza di vegetazione sottostante",
+    "c": "quando la temperatura atmosferica è inferiore a 3 gradi centigradi",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 39,
+    "testo": "Quali sono le modalità attraverso le quali i prodotti fitosanitari si disperdono nell’ambiente?",
+    "a": "Deriva, volatilità, ruscellamento e percolazione",
+    "b": "Contatto, asfissia e ingestione",
+    "c": "Deriva e ingestione",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 40,
+    "testo": "E’ possibile irrorare una coltura in presenza di vento?",
+    "a": "Sì, a seconda della direzione del vento",
+    "b": "Sì, osservando l’anemometro",
+    "c": "No",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 41,
+    "testo": "Gli imballaggi dei prodotti fitosanitari possono essere utilizzati per altri scopi?",
+    "a": "Sì, ma solo quelli di prodotti fitosanitari ammessi in agricoltura biologica",
+    "b": "Sì, purché non siano adibiti a contenere sostanze alimentari",
+    "c": "No, mai",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 42,
+    "testo": "Quali limitazioni specifiche occorre adottare sull’utilizzo di prodotti fitosanitari in prossimità di zone frequentate dalla popolazione?",
+    "a": "Nessuna limitazione se il prodotto fitosanitario è biologico",
+    "b": "Nessuna limitazione in particolare se la distanza da queste zone è superiore a 30m",
+    "c": "Prendere precauzioni affinché la nube irrorante non fuoriesca dall’appezzamento irrorato",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 43,
+    "testo": "I contenitori dei prodotti fitosanitari dopo l'uso debbono essere:",
+    "a": "bonificati, custoditi in un deposito temporaneo per un massimo di 20 giorni e smaltiti come rifiuti indifferenziati",
+    "b": "bonificati e inceneriti presso l'azienda",
+    "c": "bonificati e conferiti ad una ditta autorizzata al loro smaltimento",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 44,
+    "testo": "Entro quanto tempo dal trattamento deve essere aggiornato il registro dei trattamenti?",
+    "a": "Entro 20 giorni e comunque deve essere sempre a disposizione in caso di controlli in campo per la condizionalità",
+    "b": "Entro 30 giorni e comunque entro la raccolta deve essere a disposizione e completato a richiesta dell’autorità",
+    "c": "Entro la settimana successiva l’effettuazione del trattamento fitosanitario",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 45,
+    "testo": "I contenitori vuoti di prodotti fitosanitari possono rimanere in deposito temporaneo presso l’azienda…",
+    "a": "all’aperto, purché confinati entro la proprietà privata",
+    "b": "all’aperto, sotto coperture provvisorie",
+    "c": "in ambienti con requisiti tali da impedire qualsiasi dispersione e per un periodo massimo di un anno",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 46,
+    "testo": "Il formulario di trasporto dei rifiuti deve essere redatto…",
+    "a": "in due esemplari, uno per il produttore ed uno per il trasportatore",
+    "b": "in tre esemplari, uno per il produttore, uno per il trasportatore ed uno per lo smaltitore",
+    "c": "in quattro esemplari, uno per il produttore, due per il trasportatore ed uno per lo smaltitore",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 47,
+    "testo": "Quali fra i seguenti sono tutti prodotti fitosanitari?",
+    "a": "Concimi, insetticidi e diserbanti",
+    "b": "Acaricidi, nematocidi e fitoregolatori",
+    "c": "Prodotti antiparassitari per uso zootecnico e diserbanti",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 48,
+    "testo": "A cosa serve un prodotto fitosanitario insetticida?",
+    "a": "A combattere gli insetti degli animali",
+    "b": "A combattere malattie crittogamiche",
+    "c": "A combattere gli insetti dannosi alle piante coltivate",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 49,
+    "testo": "A cosa serve un prodotto fitosanitario erbicida?",
+    "a": "A controllare o eliminare le erbe infestanti",
+    "b": "A favorire lo sviluppo delle erbe del prato",
+    "c": "Alla sterilizzazione del suolo",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 50,
+    "testo": "A che cosa servono i fungicidi?",
+    "a": "A combattere le malattie crittogamiche delle piante coltivate",
+    "b": "Esclusivamente ad eliminare i funghi nelle fungaie a fine ciclo produttivo",
+    "c": "A distruggere le foglie attaccate dal marciume",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 51,
+    "testo": "Cosa si intende per sostanza attiva?",
+    "a": "Una sostanza che aumenta l’efficacia del prodotti fitosanitario",
+    "b": "La sostanza contenuta in un prodotto fitosanitario che agisce contro le avversità da combattere",
+    "c": "Un prodotto fitosanitario che può essere acquistato solamente da chi possiede il certificato per utilizzatore professionale",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 52,
+    "testo": "Cosa si intende per “preparato” o “formulato commerciale”?",
+    "a": "Solo una miscela di più sostanze attive",
+    "b": "Il prodotto derivante dalla miscelazione con l’acqua",
+    "c": "Il prodotto fitosanitario come acquistato dal distributore",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 53,
+    "testo": "Che cosa sono i coformulanti?",
+    "a": "Sostanze che riducono la tossicità della sostanza attiva",
+    "b": "Sostanze che completano il prodotto fitosanitario",
+    "c": "Sostanze che prolungano il tempo di sicurezza",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 54,
+    "testo": "Cosa significa il parametro della  DL 50 riportata nella scheda di sicurezza?",
+    "a": "Il 50% del prodotto che può essere letale in caso di ingestione accidentale da parte dell’operatore",
+    "b": "La dose che uccide il 50% degli animali sottoposti a trattamento",
+    "c": "La dose da diluire al 50% per avere un’azione letale",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 55,
+    "testo": "A cosa si riferisce  la CL50 riportata nella scheda di sicurezza?",
+    "a": "Al rischio di tossicità per via cutanea",
+    "b": "Al rischio di tossicità per via inalatoria",
+    "c": "Al rischio di tossicità per ingestione",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 56,
+    "testo": "Prodotti fitosanitari diversi contenenti la stessa sostanza attiva possono essere contrassegnati con pittogrammi e frasi di rischio differenti?",
+    "a": "No",
+    "b": "Dipende dalla taglia della confezione del prodotto fitosanitario",
+    "c": "Sì",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 57,
+    "testo": "Cosa fare nel caso non venga consegnata da parte del venditore la Scheda di Sicurezza (SDS) all’atto dell’acquisto di un prodotto fitosanitario?",
+    "a": "Nulla, perché non è necessaria",
+    "b": "Pretendere il rilascio in quanto obbligatorio",
+    "c": "Nulla, perché le informazioni sono riportate già sull’etichetta",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 58,
+    "testo": "Un prodotto contrassegnato dal simbolo del “punto esclamativo” indica:",
+    "a": "Prodotto pericoloso",
+    "b": "Prodotto nocivo",
+    "c": "Prodotto non pericoloso",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 59,
+    "testo": "Dove possono essere reperiti i prodotti fitosanitari per utilizzatori professionali?",
+    "a": "Da un altro agricoltore in caso di necessità",
+    "b": "Esclusivamente da rivenditori autorizzati",
+    "c": "On line anche in assenza del certificato di utilizzatore professionale",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 60,
+    "testo": "Possono essere acquistati prodotti fitosanitari in confezioni non sigillate o non originali?",
+    "a": "Sì, purché si tratti di prodotti poco tossici",
+    "b": "No, in nessun caso",
+    "c": "Solo nel caso il rivenditore ne garantisca la provenienza e l’efficacia",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 61,
+    "testo": "Quali sono alcuni requisiti tassativi per l’acquisto ed il commercio dei prodotti fitosanitari?",
+    "a": "La confezione deve essere integra, completa di etichetta ed in vetro",
+    "b": "Confezione originale, numero e data di registrazione del Ministero della Salute, classificazione del prodotto",
+    "c": "Qualora l’acquisto sia fatto tramite ordinazione scritta,  non valgono le norme previste per la vendita diretta",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 62,
+    "testo": "Per fitotossicità si intende un danno provocato da un prodotto fitosanitario...",
+    "a": "alle colture agrarie",
+    "b": "ad animali e pesci",
+    "c": "all’uomo",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 63,
+    "testo": "Chi è responsabile di eventuali intossicazioni dell’operatore durante il trattamento per il cattivo uso dei DPI?",
+    "a": "Chi effettua il trattamento",
+    "b": "Chi ha commissionato il trattamento",
+    "c": "Chi ha venduto il prodotto",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 64,
+    "testo": "L’uso del mezzo aereo per i trattamenti fitosanitari in Piemonte è consentito?",
+    "a": "Sì sempre",
+    "b": "No, è vietato salvo autorizzazione in deroga",
+    "c": "Sì solo sulla vite con droni",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 65,
+    "testo": "Cosa sono i metaboliti di una sostanza attiva?",
+    "a": "Solventi derivanti dalla degradazione dei prodotti di partenza",
+    "b": "Prodotti di trasformazione e di degradazione del prodotto di partenza",
+    "c": "Adesivanti derivanti dalla trasformazione del prodotto di partenza",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 66,
+    "testo": "Che cosa si intende per coformulanti o coadiuvanti di  un prodotto fitosanitario?",
+    "a": "Sostanze di degradazione del prodotto fitosanitario",
+    "b": "Sostanze estranee formatasi nel processo produttivo o durante la conservazione",
+    "c": "Sostanze che migliorano l’azione della sostanza attiva, favorendone la regolare distribuzione e la persistenza",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 67,
+    "testo": "Cosa si intende per tempo di rientro?",
+    "a": "L’intervallo di tempo che, deve trascorrere tra il trattamento e l’accesso di uomini o animali nella zona trattata",
+    "b": "L’intervento di tempo previsto tra la raccolta del prodotto e la semina della coltura successiva sullo stesso appezzamento",
+    "c": "L’intervallo di tempo previsto tra la raccolta del prodotto trattato e il suo trasporto presso il centro di distribuzione",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 68,
+    "testo": "Quando in etichetta non è indicato il tempo di rientro, dopo quanto tempo è buona norma  rientrare in un appezzamento trattato senza gli opportuni DPI?",
+    "a": "Almeno 48 ore,",
+    "b": "Il tempo dato dall’intervallo di sicurezza",
+    "c": "Almeno 12 ore",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 69,
+    "testo": "Qual è  il simbolo che identifica un prodotto “pericoloso” per tossicità acuta ?",
+    "a": "Una croce di S. Andrea bianca inserito in un riquadro romboidale",
+    "b": "Un punto esclamativo inserito in un riquadro romboidale",
+    "c": "Un teschio su ossa incrociate inserito in un riquadro romboidale",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 70,
+    "testo": "Chi è responsabile di eventuali danni che potrebbero verificarsi in seguito all’uso dei prodotti fitosanitari in modo non conforme alle indicazioni?",
+    "a": "Colui che ha eseguito il trattamento",
+    "b": "Colui che ha acquistato il prodotto fitosanitario",
+    "c": "Colui che ha venduto il prodotto fitosanitario",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 71,
+    "testo": "Cosa si intende per residuo di una sostanza attiva?",
+    "a": "La percentuale di sostanza attiva presente nel prodotto commerciale",
+    "b": "La quantità di sostanza attiva, delle sue impurezze e/o dei suoi prodotti di metabolizzazione, degradazione o reazione, presenti in qualsiasi substrato (suolo, acqua, vegetali, alimenti)",
+    "c": "La quantità di sostanza attiva che residua nel serbatoio della macchina di distribuzione dopo aver effettuato il trattamento",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 72,
+    "testo": "Cosa è il registro dei trattamenti?",
+    "a": "Un registro dove si annotano le date di effettuazione dei trattamenti",
+    "b": "Un registro del contoterzista in cui il contoterzista stesso riporta tutti i trattamenti che ha effettuato nell’anno presso i propri clienti",
+    "c": "Un registro dove vengono annotate tutte le informazioni relative ai trattamenti effettuati durante l’anno su ogni appezzamento o coltura",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 73,
+    "testo": "Il certificato di abilitazione per utilizzatori professionali……",
+    "a": "è anche necessario per l’attività di consulente",
+    "b": "è necessario per l’acquisto e l’utilizzo di tutti i prodotti fitosanitari per uso professionale",
+    "c": "è necessario solo per l’acquisto di tutti i prodotti fitosanitari per uso professionale",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 74,
+    "testo": "Chi acquista prodotti fitosanitari ad uso professionale:",
+    "a": "deve esibire al venditore il certificato di abilitazione all’acquisto e all’utilizzo dei prodotti fitosanitari",
+    "b": "se lo ritiene utile, può conservare per un anno, insieme al registro dei trattamenti, la documentazione relativa all’acquisto",
+    "c": "prima dell’acquisto deve dichiarare al venditore l’estensione della superficie che intende trattare",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 75,
+    "testo": "Un agricoltore che affida i trattamenti fitosanitari ad un contoterzista deve:",
+    "a": "verificare che sia  in possesso del certificato di utilizzatore professionale",
+    "b": "verificare che sia in possesso del certificato di abilitazione alla vendita",
+    "c": "verificare che sia in possesso del certificato di abilitazione alla professione di contoterzista",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 76,
+    "testo": "Che cosa si intende per Limite Massimo di Residui (LMR) di una sostanza attiva?",
+    "a": "La quantità massima di sostanza attiva ammessa sui vegetali al momento della raccolta",
+    "b": "La quantità massima di sostanza attiva che residua nella botte al termine del trattamento",
+    "c": "La quantità massima di sostanza attiva ammessa sui vegetali al momento della commercializzazione",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 77,
+    "testo": "Cosa si intende per soglia di intervento?",
+    "a": "L’intervallo di date entro le quali è economicamente vantaggioso effettuare un trattamento",
+    "b": "La valutazione del costo del trattamento rispetto ai ricavi ipotetici per la vendita del prodotto finale",
+    "c": "Il limite di infezione o di infestazione oltre il quale è necessario intervenire per evitare danni economici",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 78,
+    "testo": "I prodotti fitosanitari ad uso non professionale per piante edibili (PFnPE):",
+    "a": "possono essere acquistati presso i rivenditori autorizzati esclusivamente da coloro che possiedono il certificato di abilitazione per utilizzatori non professionali",
+    "b": "possono essere acquistati ovunque e solo dagli utilizzatori non professionali",
+    "c": "possono essere acquistati presso i rivenditori autorizzati sia dagli utilizzatori non professionali che da coloro che possiedono il certificato di abilitazione",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 79,
+    "testo": "Quali responsabilità assume chi acquista prodotti fitosanitari?",
+    "a": "Nessuna responsabilità",
+    "b": "È considerato responsabile solo se il prodotto non viene utilizzato secondo le indicazioni del produttore",
+    "c": "La responsabilità diretta di modalità idonee di trasporto, conservazione e di impiego del prodotto e del corretto smaltimento delle confezioni",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 80,
+    "testo": "Il certificato di abilitazione per utilizzatori professionali può essere ceduto ad un’altra persona per acquistare prodotti fitosanitari?",
+    "a": "Sì, se viene utilizzato per acquistare prodotti fitosanitari presso la rivendita di fiducia",
+    "b": "No, in quanto è un documento personale",
+    "c": "Sì, ma solo se viene ceduto a un familiare o a un coadiuvante",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 81,
+    "testo": "Quale pittogramma è riportato sull’etichetta di un prodotto fitosanitario pericoloso per l’ambiente?",
+    "a": "Un pesce",
+    "b": "Un albero privo di foglie e un pesce",
+    "c": "Un punto esclamativo",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 82,
+    "testo": "Quali sono le attività regolamentate dal PAN?",
+    "a": "Il finanziamento dei corsi finalizzati al conseguimento dei certificati fitosantari",
+    "b": "L'uso sostenibile dei prodotti fitosanitari",
+    "c": "L'autorizzazione all'impiego di organismi geneticamente modificati",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 83,
+    "testo": "E’ obbligatorio registrare i trattamenti con prodotti fitosanitari alle colture agricole?",
+    "a": "Sì, ma solo quando non si utilizzano prodotti  autorizzati in agricoltura biologica",
+    "b": "Sì, sempre",
+    "c": "No, è obbligatorio solo nel caso in cui il trattamento abbia procurato fastidio a qualcuno",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 84,
+    "testo": "Il registro dei trattamenti deve esser compilato solo per i trattamenti effettuati nelle aziende agricole?",
+    "a": "Sì, indipendentemente dalla coltura trattata",
+    "b": "No, anche per i trattamenti effettuati negli orti e giardini familiari",
+    "c": "No, anche per i trattamenti per la difesa delle derrate alimentari e per gli impieghi extra-agricoli",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 85,
+    "testo": "Nel caso in cui non ci si rivolga ad un contoterzista, da chi deve essere compilato il registro dei trattamenti?",
+    "a": "Dall’organizzazione professionale di categoria o dal commercialista",
+    "b": "Da chi ha effettuato il trattamento",
+    "c": "Da chi ha venduto il prodotto fitosanitario utilizzato per il trattamento",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 86,
+    "testo": "Il non rispetto delle indicazioni riportate in etichetta relativamente alle indicazioni per la tutela della salute o dell'ambiente puo' comportare:",
+    "a": "un richiamo per il possessore del certificato",
+    "b": "la sospensione del certificato per un periodo di tempo",
+    "c": "esclusivamente una sanzione amministrativa",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 87,
+    "testo": "In riferimento ai prodotti fitosanitari autorizzati ritirati o revisionati, esistono delle informazioni elettronicamente accessibili al pubblico rese disponibili dalle autorità competenti?",
+    "a": "Sì, sul sito web del Ministero delle Politiche Agricole e Forestali nella banca dati prodotti fitosanitari revocati",
+    "b": "Sì, sul sito web del Ministero della Salute nella banca dati prodotti fitosanitari",
+    "c": "No, esistono solo le schede di sicurezza (SDS) in formato cartaceo consegnate dal rivenditore",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 88,
+    "testo": "Nel caso in cui dovessero verificarsi fenomeni di deriva dovuti all'utilizzo non corretto del prodotto fitosanitario nella fase di distribuzione della miscela:",
+    "a": "all'utilizzatore professionale viene fatto un richiamo verbale dai Carabinieri Forestali",
+    "b": "l'utilizzatore professionale viene invitato a sospendere il trattamento",
+    "c": "all'utilizzatore professionale viene sospeso per un periodo di tempo il certificato da parte dell'autorità competente",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 89,
+    "testo": "Nel caso di utilizzo di un prodotto fitosanitario da parte di un conto terzista in ambito extra agricolo:",
+    "a": "è necessario annotare il trattamento sul registro dei trattamenti",
+    "b": "non è necessario annotare il trattamento sul registro essendo in ambito extra agricolo",
+    "c": "è necessario annotare il trattamento solo nel caso in cui siano utilizzati prodotti pericolosi per l’ambiente",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 90,
+    "testo": "Come sono etichettati e contrassegnati i prodotti fitosanitari sensibilizzanti per inalazione?",
+    "a": "Con un teschio nero su ossa incrociate inserite in un quadrato rettangolare di colore giallo-arancio e la scritta “Irritante”",
+    "b": "Con la sola scritta “Nocivo”, senza nessun contrassegno e disegno particolare",
+    "c": "Con un pittogramma a forma di losanga con fondo bianco e bordo rosso contenente il simbolo della persona danneggiata di colore nero e la scritta “pericolo”.",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 91,
+    "testo": "La scheda di dati di sicurezza di un prodotto fitosanitario può essere consegnata su supporto magnetico o per via elettronica?",
+    "a": "Sì, ma solo se si dichiara di essere in possesso di un computer o di essere collegati a internet",
+    "b": "No, la scheda di dati di sicurezza deve essere consegnata sempre a mano in fotocopia cartacea",
+    "c": "No,  la scheda di dati di sicurezza deve essere consegnata sempre a mano in originale",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 92,
+    "testo": "Gli insetti e gli acari presenti sulle colture, sono tutti dannosi?",
+    "a": "No, perché molti sono predatori e parassiti di organismi nocivi",
+    "b": "Sì, specialmente su alcune coltivazioni agricole",
+    "c": "No, se sono ormai diventati adulti",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 93,
+    "testo": "In quale gruppo si deve scegliere il prodotto da utilizzare per combattere gli afidi dannosi alle colture?",
+    "a": "Insetticidi",
+    "b": "Fungicidi",
+    "c": "Acaricidi",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 94,
+    "testo": "Le tecniche di lotta biologica possono essere utilizzate solo in agricoltura biologica?",
+    "a": "Sì, perché lotta e agricoltura biologica sono la stessa cosa",
+    "b": "Sì, poiché bisogna aderire ad un regolamento comunitario specifico",
+    "c": "No, anche al di fuori del contesto dell’agricoltura biologica",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 95,
+    "testo": "Cosa si intende per difesa integrata?",
+    "a": "L’uso congiunto e razionale di mezzi agronomici, fisici, biologici e chimici",
+    "b": "L’utilizzo di trattori a trazione integrale per l’effettuazione di trattamenti",
+    "c": "L’insieme integrato di anticrittogamici ed insetticidi",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 96,
+    "testo": "Cosa sono i trattamenti a calendario?",
+    "a": "Quelli consigliati sui lunari",
+    "b": "Quelli effettuati a scopo cautelativo a date fisse uguali ogni anno",
+    "c": "Quelli effettuati a scopo cautelativo in momenti prestabiliti senza tenere conto della presenza del parassita",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 97,
+    "testo": "Cosa si intende per lotta biologica?",
+    "a": "L’uso esclusivo dei fattori naturali che limitano l’azione degli agenti nocivi per le colture",
+    "b": "L’uso di prodotti fitosanitari biologici secondo calendari predisposti",
+    "c": "L’uso di fitosanitari di sintesi in tempi e modi stabiliti in base al grado di infestazione e alle condizioni meteorologiche",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 98,
+    "testo": "Nelle macchine irroratrici ad alto volume la quantità di prodotto da irrorare per ettaro, rispetto a quelle a basso volume, è...",
+    "a": "maggiore",
+    "b": "minore",
+    "c": "circa uguale",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 99,
+    "testo": "La taratura e il controllo funzionale delle macchine irroratrici sono necessarie per:",
+    "a": "eseguire meno trattamenti",
+    "b": "ridurre i tempi necessari per i trattamenti",
+    "c": "ridurre le perdite di prodotti fitosanitari nell’ambiente",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 100,
+    "testo": "Ai fini della sicurezza individuale è più pericoloso utilizzare una irroratrice...",
+    "a": "trainata",
+    "b": "a spalla",
+    "c": "portata",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 101,
+    "testo": "La tracimazione della miscela di prodotto fitosanitario dall’attrezzatura utilizzata per effettuare il trattamento è da evitare?",
+    "a": "No, purché avvenga sulla coltura da trattare",
+    "b": "Sì, sempre",
+    "c": "Sì, se si tratta di prodotti pericolosi per l’ambiente acquatico",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 102,
+    "testo": "Può una coltura diventare un’infestante per la coltura che segue?",
+    "a": "Sì, sempre",
+    "b": "No, mai",
+    "c": "Sì, è possibile",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 103,
+    "testo": "Qual è un possibile mezzo di previsione delle infezioni fungine utile a valutare la necessità di trattamenti?",
+    "a": "Il controllo dei parametri meteorologici",
+    "b": "Non esistono mezzi adatti",
+    "c": "Il controllo del colore delle foglie",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 104,
+    "testo": "Cosa può provocare la pratica della monocoltura con impiego di prodotti fitosanitari?",
+    "a": "L’accumulo nel terreno di sostanze attive ed il selezionarsi di organismi dannosi alle colture resistenti ai prodotti fitosanitari",
+    "b": "L’accumulo di sostanza organica nel terreno e la specializzazione della micro fauna terricola",
+    "c": "Il peggioramento della struttura del terreno",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 105,
+    "testo": "E’ corretto eseguire i trattamenti fitosanitari a calendario seguendo le fasi fenologiche?",
+    "a": "Sì, perché si è sicuri di colpire in tempo l’avversità da combattere",
+    "b": "No, perché non si è certi che l’avversità  sia realmente presente o abbia raggiunto un livello di dannosità per la coltura",
+    "c": "Sì, solo se si usano prodotti fungicidi",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 106,
+    "testo": "Il controllo funzionale delle attrezzature deve essere eseguito",
+    "a": "dall’agricoltore",
+    "b": "in una qualsiasi officina meccanica",
+    "c": "presso Centri riconosciuti dalle Regioni da parte di tecnici abilitati",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 107,
+    "testo": "Qual è l’operazione più corretta per contrastare la comparsa di resistenza ad un sostanza attiva?",
+    "a": "Alternare l’utilizzo con un’altra sostanza attiva con diverso meccanismo di azione",
+    "b": "Aumentare il dosaggio della stessa sostanza attiva riducendo il numero di trattamenti",
+    "c": "Aumentare il numero degli interventi riducendo la quantità di sostanza attiva usata per ogni trattamento",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 108,
+    "testo": "Quale deve essere il comportamento nel caso in cui le confezioni presenti nel locale adibito a magazzino dei prodotti fitosanitari si rompano e fuoriescano quantità anche minime di prodotto fitosanitario?",
+    "a": "Occorre lavare la superficie imbrattata con acqua e convogliare il residuo nella fognatura per evitare l’inquinamento ambientale",
+    "b": "Occorre pulire le superfici imbrattate, raccogliere il prodotto, se liquido, con materiale assorbente quale segatura o sabbia per impedire che il prodotto finisca nella fognatura e smaltire il rifiuto secondo le norme vigenti",
+    "c": "Occorre intervenire provvedendo ad asciugare la superficie con una spugna o con uno strofinaccio",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 109,
+    "testo": "Per stemperare il formulato è meglio utilizzare",
+    "a": "sempre lo stesso recipiente",
+    "b": "un recipiente diverso per ciascun tipo di prodotto",
+    "c": "un dispositivo pre-miscelatore",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 110,
+    "testo": "Com’è giusto che sia il serbatoio della macchina irroratrice?",
+    "a": "Con pareti interne lisce, con spigoli e con agitatore",
+    "b": "Con pareti interne lisce, senza spigoli e con agitatore",
+    "c": "Con pareti interne ruvide, senza spigoli e con agitatore",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 111,
+    "testo": "Se durante la distribuzione di un prodotto fitosanitario con barra irroratrice l’altezza di lavoro della barra stessa è piuttosto elevata si hanno:",
+    "a": "eccessive sovrapposizioni dei getti",
+    "b": "corrette sovrapposizioni dei getti",
+    "c": "zone non trattate",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 112,
+    "testo": "Quando l’altezza di lavoro della barra irroratrice è troppo vicina al suolo si hanno:",
+    "a": "eccessive sovrapposizioni dei getti",
+    "b": "corrette sovrapposizioni dei getti",
+    "c": "zone non trattate",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 113,
+    "testo": "Con temperature alte e umidità relativa bassa si deve assolutamente evitare:",
+    "a": "l’applicazione di alti volumi di distribuzione",
+    "b": "l’applicazione di medi volumi di distribuzione",
+    "c": "l’applicazione di bassi volumi di distribuzione",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 114,
+    "testo": "Quali di questi controlli rientrano tra quelli relativi al controllo funzionale delle macchine irroratrici?",
+    "a": "Pulizia dei filtri, controllo e pulizia degli ugelli, controllo della pressione dei pneumatici",
+    "b": "Lubrificazione degli snodi, controllo del regolatore di pressione, controllo dell’anemometro",
+    "c": "Controllo della portata, del manometro, dell’impianto idraulico, dell’assetto delle barre",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 115,
+    "testo": "Qual è lo scopo della taratura delle macchine?",
+    "a": "Adattare l’irroratrice alla coltura da trattare ed alla sua fase vegetativa",
+    "b": "Verificare che la distribuzione del prodotto fitosanitario sia effettuata nel momento corretto",
+    "c": "Verificare i parametri di uniformità, funzionalità e tenuta dei diversi componenti della macchina",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 116,
+    "testo": "Il controllo funzionale, la regolazione e la manutenzione delle macchine irroratrici sono necessarie per:",
+    "a": "fare meno trattamenti poiché aumenta notevolmente l’efficienza dell’attrezzatura",
+    "b": "ridurre i tempi necessari per i trattamenti poiché si utilizzano minori quantità d’acqua, avendo la possibilità di operare a più bassi volumi",
+    "c": "ridurre gli effetti negativi sulla salute e l’ambiente e migliorare l'efficacia dei trattamenti",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 117,
+    "testo": "Alcuni prodotti fitosanitari possono essere impiegati per trattamenti di zone non agricole?",
+    "a": "Sì, basta che sia indicata l'avversità da trattare",
+    "b": "No, mai",
+    "c": "Solo quando è specificamente indicato in etichetta",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 118,
+    "testo": "Cosa sono i prodotti fitosanitari pronti all’impiego?",
+    "a": "Sono tutti i prodotti preparati e confezionati pronti per l’uso",
+    "b": "Sono esclusivamente i prodotti che si possono acquistare senza certificato per utilizzatore professionale",
+    "c": "Sono prodotti che non richiedono l’utilizzo di DPI",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 119,
+    "testo": "Che azione svolge un prodotto fungicida di copertura?",
+    "a": "Preventiva: impedisce lo sviluppo dell’infezione",
+    "b": "Curativa: consente di combattere la malattia durante l’incubazione",
+    "c": "Eradicante: blocca lo sviluppo di infezioni già manifeste",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 120,
+    "testo": "Quando vengono miscelati due o più prodotti fitosanitari con intervalli di sicurezza diversi, dopo quanti giorni si può effettuare la raccolta?",
+    "a": "Dopo il numero di giorni indicati sul prodotto con l’intervallo di sicurezza più lungo",
+    "b": "Dopo il numero di giorni indicati per il prodotto più tossico",
+    "c": "Dopo un numero di giorni derivanti dalla somma dell’intervallo di sicurezza dei prodotti miscelati",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 121,
+    "testo": "L’intervallo di sicurezza di un prodotto fitosanitario varia se viene diminuita la concentrazione d’impiego?",
+    "a": "No, non subisce nessuna variazione",
+    "b": "Sì, diminuisce proporzionalmente alle concentrazioni",
+    "c": "Sì, diminuisce riducendo la quantità di acqua impiegata",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 122,
+    "testo": "Il lavaggio o la conservazione dei prodotti ortofrutticoli successivi alla raccolta modificano l’intervallo di sicurezza di un prodotto fitosanitario applicato in campo?",
+    "a": "Sì, l’intervallo di sicurezza viene annullato",
+    "b": "No, rimane inalterato l’intervallo di sicurezza",
+    "c": "Sì, l’intervallo di sicurezza viene ridotto se il lavaggio è effettuato subito dopo la raccolta",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 123,
+    "testo": "Nel caso di vegetali destinati alla trasformazione industriale, surgelati o conservati, si deve o no tenere conto dell’intervallo di sicurezza?",
+    "a": "No, se i prodotti vengono lavati con cura immediatamente dopo la raccolta",
+    "b": "Sì, si deve tener conto",
+    "c": "No, non si deve tener conto perché il prodotto è consumato dopo un certo intervallo di tempo",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 124,
+    "testo": "La deriva del prodotto fitosanitario è un fenomeno ….",
+    "a": "da evitare perché causa perdita di prodotto e inquinamento di aree limitrofe con pericolo per la salute e l’ambiente",
+    "b": "da non considerare in giornate assolate perché in genere i prodotti fitosanitari si degradano rapidamente con la luce solare",
+    "c": "favorevole perché garantisce un’ottimale copertura della vegetazione",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 125,
+    "testo": "Un prodotto fitosanitario concentrato può essere impiegato tal quale?",
+    "a": "Sì, sempre",
+    "b": "No, mai",
+    "c": "Sì, se indicato in etichetta",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 126,
+    "testo": "Che cosa bisogna fare delle sementi conciate e avanzate dalla semina?",
+    "a": "Sottoporle a lavaggio e destinarle all’alimentazione animale",
+    "b": "Generalmente considerarle rifiuti “speciali” e smaltirle secondo quanto stabilito dalle normative nazionali e locali",
+    "c": "Bruciarle nella confezione originale",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 127,
+    "testo": "Con i prodotti fitosanitari a base di insetticidi possono essere trattati gli animali da allevamento?",
+    "a": "Solamente se non somministrati con gli alimenti",
+    "b": "No, mai",
+    "c": "Sì, ma devono restare separati dagli altri animali e non possono essere commercializzati i prodotti derivanti dal loro allevamento per almeno 15 giorni",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 128,
+    "testo": "Effettuato il trattamento di un frutteto con un formulato che non riporta indicazioni sul tempo di rientro, quanto tempo è buona norma attendere prima di poter procedere al diradamento nel frutteto stesso in assenza di opportuni dispositivi di protezione Individuale (DPI)?",
+    "a": "Almeno 72 ore",
+    "b": "Almeno 48 ore",
+    "c": "Almeno 60 ore",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 129,
+    "testo": "Se si rende necessario eseguire un trattamento in prossimità della raccolta, quale tipo di prodotto fitosanitario occorre impiegare?",
+    "a": "Un prodotto fitosanitario con un tempo di rientro inferiore all'intervallo che intercorre fra il trattamento e la commercializzazione del prodotto",
+    "b": "Un prodotto fitosanitario con un intervallo di sicurezza  inferiore all'intervallo che intercorre fra il trattamento e la raccolta del prodotto",
+    "c": "Un prodotto fitosanitario autorizzato in agricoltura biologica purché il prodotto raccolto venga lavato accuratamente prima della vendita",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 130,
+    "testo": "E’ possibile impiegare prodotti fitosanitari per scopi diversi da quelli indicati in etichetta?",
+    "a": "No",
+    "b": "Sì, basta che sia riportata la coltura che si vuole trattare",
+    "c": "Sì, basta sia riportata l’avversità che si vuole combattere",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 131,
+    "testo": "Come devono essere conservati i prodotti fitosanitari?",
+    "a": "È sufficiente che siano tenuti separati da sostanze alimentari o mangimi",
+    "b": "In un luogo appartato nell’abitazione dell’utilizzatore professionale",
+    "c": "In appositi locali o in appositi armadi ambedue da tenere chiusi a chiave",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 132,
+    "testo": "E’ possibile miscelare prodotti fitosanitari diversi?",
+    "a": "Sì, previa consultazione delle indicazioni di compatibilità in etichetta",
+    "b": "Sì, solo nel caso abbiano il medesimo meccanismo d’azione",
+    "c": "No, mai",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 133,
+    "testo": "Un prodotto fitosanitario può essere impiegato su qualsiasi coltura?",
+    "a": "Sì, basta che sia riportata l’avversità che si vuole combattere",
+    "b": "No, solo per le colture indicate in etichetta",
+    "c": "Può essere impiegato per altre colture solamente dopo aver ottenuto l’autorizzazione da parte del Settore Fitosanitario regionale.",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 134,
+    "testo": "Che cosa si intende per selettività di un insetticida?",
+    "a": "la capacità di agire sugli insetti nocivi pur essendo di bassa tossicità per l’uomo",
+    "b": "la capacità di eliminare tutti gli insetti presenti nella coltura",
+    "c": "la capacità di eliminare gli insetti nocivi rispettando il più possibile gli insetti utili",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 135,
+    "testo": "Non rispettare l’epoca di intervento riportata sull’etichetta di un diserbante può dar luogo a:",
+    "a": "nessun danno perché i diserbanti vengono applicati solo in presemina",
+    "b": "danni consistenti alla coltura",
+    "c": "danni consistenti solo se si interviene dopo una pioggia",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 136,
+    "testo": "L’uso ripetuto di erbicidi con lo stesso principio attivo può dar luogo:",
+    "a": "a fenomeni di fitotossicità",
+    "b": "alla selezione di malerbe resistenti agli erbicidi impiegati",
+    "c": "al mal funzionamento della barra irroratrice",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 137,
+    "testo": "Quando un erbicida è selettivo?",
+    "a": "Quando solo le piante infestanti sono danneggiate mentre la coltura non risente del trattamento",
+    "b": "Quando solo la coltura è danneggiata mentre le erbe infestanti sono risparmiate",
+    "c": "Quando sia la coltura che le erbe infestanti vengono danneggiate  dal trattamento",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 138,
+    "testo": "Cosa si intende per organismi non bersaglio?",
+    "a": "Tutti gli organismi non oggetto del trattamento che possono subire, in modo diretto o indiretto, qualsiasi forma di condizionamento a seguito della distribuzione del prodotto fitosanitario",
+    "b": "Tutti gli organismi che muoiono a seguito della distribuzione del prodotto fitosanitario",
+    "c": "Tutti gli organismi presenti nei corpi idrici",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 139,
+    "testo": "Prima di miscelare due prodotti fitosanitari per un trattamento bisogna:",
+    "a": "leggere attentamente la voce “compatibilità” sulle due etichette",
+    "b": "preparare due soluzioni distinte e poi unirle",
+    "c": "preparare una dose doppia di acqua perché i prodotti sono due",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 140,
+    "testo": "Un prodotto registrato contro la peronospora della vite può essere utilizzato contro la peronospora della patata?",
+    "a": "Sì, in quanto è un prodotto specifico contro la peronospora",
+    "b": "Sì, anche se si tratta di una coltura frutticola e una orticola",
+    "c": "Solo se riporta in etichetta anche la patata come coltura autorizzata",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 141,
+    "testo": "Dovendo fare un trattamento su colture ortive a raccolta scalare",
+    "a": "bisogna rispettare l’intervallo di sicurezza per tutte le raccolte",
+    "b": "non bisogna rispettare l’intervallo di sicurezza in quanto la raccolta è frazionata nel tempo",
+    "c": "bisogna rispettare l’intervallo di sicurezza soltanto per l’ultima raccolta",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 142,
+    "testo": "Se si effettuano trattamenti della frutta in post-raccolta prima di immetterla sul mercato è necessario",
+    "a": "rispettare l’intervallo di sicurezza",
+    "b": "pulirla meccanicamente",
+    "c": "effettuare gli opportuni lavaggi prima dell’immissione in commercio",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 143,
+    "testo": "Quando si effettuano trattamenti con prodotti fitosanitari da diluire è opportuno",
+    "a": "scaricare la soluzione avanzata  in un campo non coltivato",
+    "b": "preparare il quantitativo di soluzione effettivamente necessario per il trattamento",
+    "c": "scaricare la soluzione avanzata nella fognatura evitando sversamenti",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 144,
+    "testo": "Quali fenomeni si possono riscontrare impiegando un erbicida a dose più alta di quella consigliata?",
+    "a": "Fitotossicità per la coltura",
+    "b": "Aumento della produzione, perché si eliminano tutte le infestanti",
+    "c": "Nessuno, se dato in pre-emergenza",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 145,
+    "testo": "Tutti i prodotti fitosanitari possono essere distribuiti nelle serre?",
+    "a": "Sì, basta che in etichetta siano riportate l'avversità e la coltura",
+    "b": "No, nelle serre è vietato l'uso di qualsiasi prodotto fitosanitario",
+    "c": "Sì, quelli nei quali è specificato in etichetta",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 146,
+    "testo": "L’indicazione riportata in una etichetta di un prodotto fitosanitario di una dose di 1,5 litri per ettaro equivale a :",
+    "a": "1,5 litri per 10 are di terreno",
+    "b": "1,5 litri per 1.000 metri quadrati di terreno",
+    "c": "0,75 litri per 5.000 metri quadrati di terreno",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 147,
+    "testo": "Nel caso che si debba trattare 9.000 metri quadrati di terreno e la dose prescritta in etichetta sia di un litro di prodotto fitosanitario per ettaro si dovrà preparare una soluzione utilizzando:",
+    "a": "0,09 litri di prodotto fitosanitario",
+    "b": "0,9 litri di prodotto fitosanitario",
+    "c": "9 litri di prodotto fitosanitario",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 148,
+    "testo": "Passando da un’attrezzatura a volume normale ad una a basso volume la dose di prodotto fitosanitario per ettaro indicata in etichetta deve cambiare?",
+    "a": "No",
+    "b": "Si",
+    "c": "Dipende dal prodotto",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 149,
+    "testo": "ALLEGATO B RILASCIO DEL CERTIFICATO DI ABILITAZIONE PER DISTRIBUTORI DI PRODOTTI FITOSANITARI DOMANDE DEL TEST D'ESAME DOMANDA RISPOSTA CORRETTA P.TI Quando l’operatore agricolo miscela due o più prodotti fitosanitari con intervalli di sicurezza diversi, dopo quanti giorni può effettuare la raccolta?",
+    "a": "Dopo il numero di giorni indicati sul prodotto con l’intervallo di sicurezza più lungo",
+    "b": "Dopo il numero di giorni indicati per il prodotto più tossico",
+    "c": "Dopo un numero di giorni derivanti dalla somma dell’intervallo di sicurezza dei prodotti miscelati",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 150,
+    "testo": "Le confezioni di prodotti fitosanitari possono essere tenute a contatto diretto di pareti e pavimenti?",
+    "a": "Sì, se il locale non è seminterrato",
+    "b": "No",
+    "c": "Solo se le confezioni sono in materiale plastico",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 151,
+    "testo": "Un rivenditore è obbligato a consegnare la Scheda di sicurezza (SDS) all’atto dell’acquisto di un prodotto fitosanitario?",
+    "a": "No, mai",
+    "b": "Sì, sempre",
+    "c": "No se l’ha già consegnata allo stesso acquirente meno di un anno prima e nel frattempo non è stata modificata",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 152,
+    "testo": "Attraverso quali vie può avvenire un’intossicazione acuta?",
+    "a": "Solamente per ingestione",
+    "b": "Attraverso la pelle, per ingestione e attraverso l’apparato respiratorio",
+    "c": "Solamente attraverso la pelle",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 153,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Alcuni prodotti fitosanitari possono essere impiegati per trattamenti di zone non agricole?",
+    "a": "Sì, sempre",
+    "b": "No",
+    "c": "Solo quando è specificamente indicato in etichetta",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 154,
+    "testo": "Un prodotto aficida può essere impiegato su qualsiasi coltura per la lotta contro gli afidi?",
+    "a": "Sì, purché venga rispettato il tempo di carenza più elevato",
+    "b": "No, solo per le colture indicate in etichetta",
+    "c": "Sì, in quanto è un prodotto specifico",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 155,
+    "testo": "Un prodotto fitosanitario concentrato può essere impiegato come tale?",
+    "a": "Sì, sempre",
+    "b": "No, mai",
+    "c": "Solamente se riportato in etichetta",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 156,
+    "testo": "I prodotti fitosanitari per essere immessi in commercio da quale Ente devono essere autorizzati?",
+    "a": "Dai Settori Fitosanitari Regionali (SFR)",
+    "b": "Dal Ministero delle Politiche Agricole Alimentari e Forestali",
+    "c": "Dal Ministero della Salute",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 157,
+    "testo": "Nei locali di deposito e vendita di prodotti fitosanitari può avvenire lo stoccaggio/vendita di alimenti e/o di mangimi?",
+    "a": "Sì, sempre",
+    "b": "No",
+    "c": "Sì, fino ad un massimo del 10% in peso",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 158,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI I DPI che appartengono alla 3a categoria",
+    "a": "sono quelli che offrono garanzie di protezioni maggiori in termini di sicurezza in quanto alla categoria appartengono i DPI sottoposti alle prove di resistenza specifiche previste dalla norma",
+    "b": "sono quelli che presentano maggiore resistenza al rischio di abrasione; le tute, i guanti e le scarpe utilizzate in agricoltura devono appartenere a questa categoria",
+    "c": "sono quelli di progettazione complessa destinati a salvaguardare dai rischi di morte o di lesioni gravi e di carattere permanente",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 159,
+    "testo": "Cosa si intende dal punto di vista sanitario per residuo di una sostanza attiva?",
+    "a": "La percentuale di sostanza attiva, delle sue impurezze e/o dei suoi prodotti di metabolizzazione, degradazione o reazione, presenti come residuo sui prodotti alimentari",
+    "b": "La quantità di sostanza attiva, delle sue impurezze e/o dei suoi prodotti di metabolizzazione, degradazione o reazione, presenti in qualsiasi substrato (suolo, acqua, vegetali, alimenti)",
+    "c": "La quantità di sostanza attiva che residua nel serbatoio della macchina di distribuzione dopo aver effettuato il trattamento",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 160,
+    "testo": "Il certificato di abilitazione per utilizzatori professionali può essere lasciato in deposito presso il rivenditore?",
+    "a": "Sì, se gli acquisti vengono eseguiti sempre nella medesima rivendita",
+    "b": "No, in quanto è un documento personale necessario al trasporto, alla detenzione oltreché all’acquisto dei prodotti fitosanitari",
+    "c": "Sì, fino a quando il patentino non è scaduto",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 161,
+    "testo": "Un rivenditore deve accertarsi del possesso del certificato di abilitazione per utilizzatore professionale dell’acquirente ad ogni acquisto?",
+    "a": "Tutte le volte in cui vende un prodotto fitosanitario ad uso professionale",
+    "b": "Non è necessario se l’acquirente è un cliente conosciuto e se il rivenditore è in possesso dei dati del suo certificato di abilitazione",
+    "c": "Sì, sempre",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 162,
+    "testo": "E' possibile allestire locali interrati ad uso di deposito di prodotti fitosanitari?",
+    "a": "Sì, sempre",
+    "b": "Soltanto se in deroga rilasciata dal Sindaco sentito il parere tecnico dell'ASL competente",
+    "c": "No, mai",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 163,
+    "testo": "Quale, fra i seguenti, non è un prodotto fitosanitario?",
+    "a": "Un concime che ha anche una certa azione insetticida (come il calciocianamide)",
+    "b": "Un fitoregolatore (come l’auxina)",
+    "c": "Un erbicida che si può usare sia sulle colture che in ambiente urbano",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 164,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Cosa significa il parametro della dose letale 50?",
+    "a": "Il 50% di prodotto fitosanitario che può essere letale se ingerito",
+    "b": "La quantità di sostanza attiva che uccide il 50% di animali in laboratorio",
+    "c": "La quantità di prodotto fitosanitario da diluire al 50% per avere un’azione letale",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 165,
+    "testo": "Possono essere venduti prodotti fitosanitari in confezioni non sigillate o non originali?",
+    "a": "No, in nessun caso",
+    "b": "Sì, purché l’acquirente sia un contoterzista",
+    "c": "Sì, purché il rivenditore ne garantisca la provenienza",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 166,
+    "testo": "Nelle aree trattate di recente con prodotti fitosanitari e frequentate da operatori agricoli o ad essi accessibili, salvo quanto espressamente riportato in etichetta, è vietato accedere senza gli specifici dispositivi di protezione individuale:",
+    "a": "almeno nelle 12 ore successive all’applicazione del prodotto fitosanitario",
+    "b": "almeno nelle 48 ore successive all’applicazione del prodotto fitosanitario",
+    "c": "almeno nelle 24 ore successive all’applicazione del prodotto fitosanitario",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 167,
+    "testo": "Con i prodotti fitosanitari insetticidi si possono trattare gli animali domestici?",
+    "a": "Solamente se non danno latte oppure, se da carne, al massimo fino a 15 giorni prima di essere macellati",
+    "b": "No, mai",
+    "c": "Solo una volta l’anno",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 168,
+    "testo": "Perché è importante conoscere il meccanismo di azione della sostanza attiva?",
+    "a": "Precisa se un prodotto è nocivo agli insetti ed acari utili",
+    "b": "Aiuta a determinare la quantità minima utile per combattere le avversità contro cui è registrato",
+    "c": "Per evitare l’insorgenza di fenomeni di resistenza",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 169,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Quali dati minimi deve contenere la scheda informativa che ogni anno i titolari di imprese commerciali che vendono prodotti fitosanitari devono inviare al Sistema Informativo Agricolo Nazionale?",
+    "a": "Solo informazioni relative al dichiarante: ragione sociale o cognome e nome, partita iva o codice fiscale, sede e recapito telefonico o fax o e-mail, specificazione se titolare di autorizzazione o intermediario",
+    "b": "Solo informazioni relative ai prodotti quali denominazione di vendita, numero di registrazione, quantità espresse in chilogrammi o litri",
+    "c": "Tutto quanto riportato nelle risposte precedenti",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 170,
+    "testo": "In caso di insorgenza di un malessere che si ritiene in qualche modo collegato all’impiego di prodotti fitosanitari come è opportuno comportarsi?",
+    "a": "Provocare il vomito e mettersi a riposo",
+    "b": "Rivolgersi al pronto soccorso mostrando le schede di sicurezza dei prodotti utilizzati",
+    "c": "Bere del latte, distendersi per qualche ora e controllare la saturazione del sangue con un saturimetro",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 171,
+    "testo": "Qual è l’epoca di intervento legata all’attività di un prodotto fungicida di copertura?",
+    "a": "Preventiva: impedisce lo sviluppo dell’infezione",
+    "b": "Curativa: consente di combattere la malattia durante l’incubazione",
+    "c": "Eradicante: blocca lo sviluppo di infezioni già manifeste",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 172,
+    "testo": "A cosa servono i prodotti fitosanitari anticrittogamici?",
+    "a": "A combattere le malattie fungine delle piante coltivate",
+    "b": "Esclusivamente ad eliminare i funghi nelle fungaie",
+    "c": "A distruggere le foglie attaccate dal marciume",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 173,
+    "testo": "In caso di trattamenti in serra non provvista di impianto di irrorazione automatizzato, quali mezzi di protezione individuale delle vie respiratorie è opportuno utilizzare?",
+    "a": "Casco elettroventilato",
+    "b": "Facciale filtrante",
+    "c": "Facciale intero",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 174,
+    "testo": "Gli insetti e gli acari presenti sulle colture sono tutti dannosi?",
+    "a": "No",
+    "b": "Sì",
+    "c": "No, se sono adulti",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 175,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Cosa si intende per tempo di rientro?",
+    "a": "L’intervallo di tempo che, deve trascorrere tra il trattamento e l’accesso di uomini o animali nella zona trattata",
+    "b": "L’intervento di tempo che è previsto tra la raccolta del prodotto e la semina della coltura successiva sullo stesso appezzamento",
+    "c": "L’intervallo di tempo previsto tra la raccolta del prodotto trattato e il suo trasporto presso il centro di distribuzione",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 176,
+    "testo": "I prodotti fitosanitari acquistati da un utilizzatore professionale possono essere da questi ceduti ad altre persone?",
+    "a": "No, in nessun caso",
+    "b": "Solamente se si è certi che il loro impiego avvenga in modo corretto",
+    "c": "Sì, se queste persone sono in possesso del certificato",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 177,
+    "testo": "I contenitori usati dei prodotti fitosanitari, conferiti a una ditta specializzata per lo smaltimento, devono...",
+    "a": "essere accompagnati solo dalla bolla di trasporto",
+    "b": "essere accompagnati dal formulario di identificazione dei rifiuti",
+    "c": "essere accompagnati dalla fattura di acquisto",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 178,
+    "testo": "L’indicazione riportata in una etichetta di un prodotto fitosanitario di una dose di 1,5 litri per ettaro equivale a:",
+    "a": "1,5 litri per 100 litri di acqua",
+    "b": "1,5 litri per 1.000 metri quadrati di terreno",
+    "c": "0,75 litri per 5.000 metri quadrati di terreno",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 179,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI E’ opportuno irrorare una coltura in presenza di vento?",
+    "a": "Sì, con l’accortezza di trattare controvento",
+    "b": "Sì, osservando l’anemometro o i tracciati di fumo",
+    "c": "No, comunque",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 180,
+    "testo": "Nell’esercizio di vendita è buona norma tenere bene in vista i numeri telefonici di:",
+    "a": "centri antiveleno, guardia medica, ospedale più prossimo, dei Servizi di prevenzione ASL competente per territorio, dei Vigili del Fuoco",
+    "b": "Comune e Settore Fitosanitario Regionale (SFR)",
+    "c": "ospedale più prossimo e Carabinieri Forestali",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 181,
+    "testo": "Un prodotto fitosanitario registrato per difendere le colture floricole da uno specifico fungo, si può impiegare anche sulla vite contro lo stesso fungo?",
+    "a": "Sì, anche se non è indicata la vite in etichetta",
+    "b": "No, se non è indicata la vite in etichetta",
+    "c": "No, mai",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 182,
+    "testo": "Il certificato di abilitazione all’acquisto e all’utilizzo di prodotti fitosanitari è necessario per l’acquisto",
+    "a": "di tutti i prodotti chimici impiegati in agricoltura",
+    "b": "di tutti i prodotti fitosanitari ad uso professionale",
+    "c": "solo dei prodotti fitosanitari ad uso professionale non autorizzati in agricoltura biologica",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 183,
+    "testo": "In quale dei casi sottoelencati è necessario che l’acquirente sia in possesso di certificato di abilitazione all’acquisto e all’utilizzo di prodotti fitosanitari?",
+    "a": "Acquisto di fitoregolatori non PFnPE",
+    "b": "Acquisto di concime azotato da usare in zone vulnerabili da nitrati",
+    "c": "Acquisto di insetticidi PFnPE",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 184,
+    "testo": "Quali precauzioni occorre adottare effettuando i trattamenti in prossimità di abitazioni?",
+    "a": "L’obbligo di avviso con l’apposizione di cartelli indicanti la sostanza attiva utilizzata, la data del trattamento, e la durata del divieto di accesso all’area trattata, nonché il rispetto dell’etichetta",
+    "b": "Nessuna indicazione se il prodotto fitosanitario è autorizzato in agricoltura biologica",
+    "c": "Nessuna precauzione in assenza di vento",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 185,
+    "testo": "In una rivendita di prodotti fitosanitari è ammessa la vendita di prodotti fitosanitari da parte di dipendenti in assenza del titolare?",
+    "a": "No, mai",
+    "b": "Soltanto di prodotti fitosanitari non professionali per piante edibili (PFnPE)",
+    "c": "Soltanto se il dipendente è in possesso di certificato di abilitazione alla vendita",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 186,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Quali obblighi ha il venditore all’atto della vendita di prodotti fitosanitari ad uso professionale?",
+    "a": "Deve verificare che l’acquirente sia titolare o dipendente di un’azienda agricola o di giardinaggio, che sia maggiorenne e che abbia con sé i DPI necessari al trasporto di prodotti fitosanitari",
+    "b": "Deve accertare la validità del certificato di abilitazione all’utilizzo di prodotti fitosanitari ad uso professionale, l’identità dell’acquirente e registrare i prodotti venduti con il riferimento al numero o codice dell’abilitazione",
+    "c": "Segnalare entro 30 giorni all’ASL i dati di vendita e gli estremi dell’acquirente",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 187,
+    "testo": "Quale cartellonistica deve essere apposta sulla porta di accesso al locale deposito di prodotti fitosanitari?",
+    "a": "Divieto di accesso ai non autorizzati, un cartello generico indicante il pericolo, il cartello di divieto di fumare e di usare fiamme libere e obbligo uso DPI",
+    "b": "Divieto di accesso alle persone sprovviste del certificato di abilitazione e l’obbligo di utilizzare dispositivi di protezione individuale",
+    "c": "Cartellonistica indicante il pericolo di incendio, di scivolamento e di investimento",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 188,
+    "testo": "Qual è l’operazione più corretta per contrastare la comparsa di resistenza ad un prodotto fitosanitario?",
+    "a": "Impiegare prodotti fitosanitari con diverso meccanismo di azione",
+    "b": "Aumentare il dosaggio dello stesso prodotto fitosanitario",
+    "c": "Aumentare il numero degli interventi",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 189,
+    "testo": "Quali sono i rischi connessi all’utilizzo di un prodotto fitosanitario illegale?",
+    "a": "Rischi sanitari per la collettività e danni economici",
+    "b": "Solo rischi legati a frode fiscale per l’agricoltore",
+    "c": "Solo rischi di fitotossicità per la coltura trattata",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 190,
+    "testo": "Lo stoccaggio dei prodotti fitosanitari:",
+    "a": "può avvenire negli stessi locali dedicati allo stoccaggio di mangimi solo se i prodotti fitosanitari sono per utilizzatori non professionali",
+    "b": "deve avvenire nei contenitori originali, con etichette integre e leggibili",
+    "c": "deve prevedere il posizionamento dei prodotti su ripiani assorbenti, così da garantire un facile recupero in caso di sversamento",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 191,
+    "testo": "Tutti i prodotti fitosanitari possono essere distribuiti su colture protette?",
+    "a": "Sì",
+    "b": "No",
+    "c": "Solo quelli con specifica indicazione in etichetta",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 192,
+    "testo": "Nei locali di deposito e vendita di prodotti fitosanitari e relativi coadiuvanti è ammesso lo stoccaggio e vendita di generi alimentari?",
+    "a": "Sì, sempre",
+    "b": "No, mai",
+    "c": "Sì, purchè gli alimenti siano confezionati",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 193,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Il certificato di abilitazione alla vendita dei prodotti fitosanitari ha una validità",
+    "a": "illimitata",
+    "b": "di cinque anni",
+    "c": "di tre anni",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 194,
+    "testo": "I locali adibiti alla vendita di prodotti fitosanitari devono essere muniti di autorizzazione sanitaria?",
+    "a": "Sì",
+    "b": "No",
+    "c": "Solo se la Ditta commercializza anche generi alimentari",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 195,
+    "testo": "Gli armadi destinati al deposito dei prodotti fitosanitari:",
+    "a": "devono essere realizzati in materiale non assorbente e privi di spigoli taglienti",
+    "b": "devono essere realizzati in materiale non poroso esempio l’acciaio ed il legno",
+    "c": "non sono necessari. Possono essere utilizzati i bancali in legno che garantiscono il sollevamento dal pavimento in caso di sversamento",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 196,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Qualora si verifichino incidenti che possono provocare lo sversamento nell’ambiente di ingenti quantità di prodotto fitosanitario, quali misure è opportuno prendere?",
+    "a": "Avvertire immediatamente il Servizio di Igiene pubblica dell’Azienda Sanitaria Locale o i Vigili del Fuoco, cercando nel frattempo di limitare il più possibile la dispersione del prodotto",
+    "b": "Evitare che qualsiasi persona entri in contatto con la sostanza fuoriuscita e disperdere il più possibile il prodotto lontano dai luoghi abitati",
+    "c": "Allontanarsi immediatamente dal luogo dell’incidente ed avvertire quanto prima i Carabinieri Forestali",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 197,
+    "testo": "Il certificato di abilitazione per utilizzatori professionali",
+    "a": "è necessario solo per l’acquisto di prodotti fitosanitari ad uso professionale",
+    "b": "è necessario per l’acquisto e l’uso di tutti i prodotti fitosanitari ad uso professionale",
+    "c": "è necessario per l’acquisto anche di concimi chimici ad uso professionale",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 198,
+    "testo": "La vendita di prodotti fitosanitari oltre la data limite di commercializzazione indicata nel decreto di revoca:",
+    "a": "è consentita per due anni successivi a tale data previa comunicazione all’acquirente",
+    "b": "è sempre vietata",
+    "c": "può essere autorizzata solo da chi è in possesso di certificato di abilitazione alla consulenza",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 199,
+    "testo": "Il registro di carico e scarico ai sensi dell’art. 67 del Regolamento (CE) 1107/2009",
+    "a": "non deve essere compilato in caso di vendita di prodotti autorizzati in agricoltura biologica",
+    "b": "contiene solo scheda informativa dei dati di vendita",
+    "c": "deve essere compilato per l’acquisto e la vendita di tutti i prodotti fitosanitari",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 200,
+    "testo": "I pavimenti dei locali adibiti alla vendita/deposito di prodotti fitosanitari devono essere:",
+    "a": "di tipo impermeabile e privi di fessurazioni",
+    "b": "con pendenza sufficiente a convogliare i liquidi versati e le acque di lavaggio nella rete fognaria",
+    "c": "perfettamente piani per evitare il convogliamento di eventuali sversamenti",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 201,
+    "testo": "Dopo aver impiegato guanti per prodotti fitosanitari, prima di toglierli è opportuno:",
+    "a": "lavarli a lungo con acqua e sapone",
+    "b": "strofinarli sull’erba",
+    "c": "farli asciugare all’aria",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 202,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Durante la manipolazione dei prodotti fitosanitari, quali sono i guanti più comunemente impiegati:",
+    "a": "gomma nitrilica",
+    "b": "gomma nitrilica rivestiti internamente in cotone rigorosamente di III categoria",
+    "c": "compatibilmente con quanto rilevato durante la valutazione del rischio i guanti sono generalmente in gomma nitrilica e neoprene",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 203,
+    "testo": "Nel caso di intossicazione acuta da prodotti fitosanitari quali provvedimenti immediati occorre adottare?",
+    "a": "Rimuovere il soggetto dalla fonte di contaminazione, spogliarlo e lavarlo con acqua o detergere la cute con dei panni o della carta, non somministrare latte o alcolici e portare l’intossicato in ospedale",
+    "b": "Lavare l’intossicato con acqua e somministrare latte",
+    "c": "Portare l’intossicato sotto la doccia",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 204,
+    "testo": "Nei casi di sversamento nel locale deposito di prodotti fitosanitari occorre",
+    "a": "prevedere la presenza di materiali assorbenti inerti (sabbia, vermiculite) insieme ad una spazzola e sacchi o contenitori in plastica adeguati",
+    "b": "seguire le indicazioni riportate sulle etichette",
+    "c": "prevedere una procedura di intervento da parte di personale specializzato che utilizzi esclusivamente materiale idrorepellente",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 205,
+    "testo": "Quali prodotti fitosanitari possono essere usati per la produzione biologica?",
+    "a": "Solo i prodotti a base di rame o zolfo",
+    "b": "Solo quelli definiti “biologici”",
+    "c": "Solo quelli indicati da una apposita normativa",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 206,
+    "testo": "Cosa si intende per lotta integrata?",
+    "a": "L’uso congiunto e razionale di mezzi agronomici, fisici, biologici e chimici",
+    "b": "L’utilizzo di trattori a 4 ruote motrici o cingolati per effettuare i trattamenti",
+    "c": "La lotta che integra la difesa dell’ambiente e la sicurezza dei consumatori",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 207,
+    "testo": "Se si rende necessario eseguire un trattamento in prossimità della raccolta, quale tipo di prodotto occorre impiegare?",
+    "a": "Un prodotto fitosanitario autorizzato in agricoltura biologica",
+    "b": "Un prodotto fitosanitario con un intervallo di sicurezza inferiore all’intervallo di tempo che intercorre fra il trattamento e la raccolta",
+    "c": "Un prodotto fitosanitario con un tempo di rientro inferiore all’intervallo di tempo che intercorre fra il trattamento e la raccolta",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 208,
+    "testo": "Quali sono i prodotti fitosanitari particolarmente pericolosi per le api?",
+    "a": "I fungicidi",
+    "b": "Gli erbicidi",
+    "c": "Gli insetticidi",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 209,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Nel caso di vegetali destinati alla trasformazione industriale, surgelati o conservati, si deve o no tenere conto dell’intervallo di sicurezza?",
+    "a": "No, se i prodotti vengono lavati con acqua bollente",
+    "b": "Si deve sempre tenerne conto",
+    "c": "Non si deve tener conto se la parte edibile non entra in contatto con il prodotto fitosanitario durante l’irrorazione",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 210,
+    "testo": "I locali “sotterranei” o “seminterrati” possono essere adibiti a deposito di prodotti fitosanitari?",
+    "a": "No, possono essere adibiti solo alla vendita di prodotti fitosanitari",
+    "b": "Sì",
+    "c": "No, in nessun caso",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 211,
+    "testo": "Quali sono gli aspetti a cui occorre dare priorità durante la predisposizione del locale dei prodotti fitosanitari?",
+    "a": "Prevedere idonei DPI da utilizzarsi durante l’utilizzo dei prodotti fitosanitari",
+    "b": "Prevenire la contaminazione dei corpi idrici e dei lavoratori addetti",
+    "c": "Prevenire la contaminazione dei corpi idrici e della rete fognaria e prevedere misure di sicurezza per la protezione dell’operatore e delle persone che lo circondano",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 212,
+    "testo": "Il pittogramma seguito dalla scritta GHS 08 indica...",
+    "a": "un pericolo per la salute",
+    "b": "un pericolo per l’apparato respiratorio",
+    "c": "un pericolo derivante da un ambiente inquinato",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 213,
+    "testo": "Formulati diversi contenenti la stessa sostanza attiva possono avere frasi di pericolo differenti?",
+    "a": "No",
+    "b": "Dipende dalla taglia della confezione",
+    "c": "Sì",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 214,
+    "testo": "I prodotti fitosanitari possono essere prodotti in qualsiasi stabilimento?",
+    "a": "Sì",
+    "b": "Solo in stabilimenti che hanno specifiche attrezzature per prodotti chimici ai sensi del D. lgs 78/2018",
+    "c": "Solo in stabilimenti autorizzati per la produzione di prodotti fitosanitari",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 215,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Cosa si intende per intervallo di sicurezza?",
+    "a": "L’intervallo minimo di tempo, espresso in giorni, che deve intercorrere tra l'ultimo trattamento con un determinato prodotto fitosanitario e il consumo del prodotto raccolto",
+    "b": "L’intervallo minimo di tempo, espresso in giorni, che deve intercorrere tra l’ultimo trattamento con un determinato prodotto fitosanitario e la raccolta e, per le derrate alimentari immagazzinate, tra l’ultimo trattamento e l’immissione in commercio",
+    "c": "L’intervallo minimo di tempo, espresso in giorni, che deve intercorrere tra l'ultimo trattamento con un determinato prodotto fitosanitario e il trattamento successivo e, per le derrate alimentari immagazzinate, tra l'ultimo trattamento e il loro consumo",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 216,
+    "testo": "All’interno del locale deposito fitosanitari a garanzia di una corretta gestione delle situazioni di emergenza occorre",
+    "a": "prevedere la presenza di dotazioni di sicurezza quali: strumenti di primo soccorso, materiali assorbenti inerti (sabbia, vermiculite...) con spazzola, sacchi o contenitori in plastica, estintori (polvere e/o schiuma), DPI in un apposito armadietto",
+    "b": "prevedere la presenza di un telefono con i principali numeri utili, tra cui centro antiveleno e ASL in quanto enti titolati ad intervenire in caso di emergenza",
+    "c": "attenersi alle indicazioni contenute nelle schede di sicurezza dei prodotti in deposito al punto 02. Emergenza",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 217,
+    "testo": "Cosa si deve fare in caso di contaminazione oculare?",
+    "a": "Sciacquare gli occhi con acqua per 10-15 minuti e recarsi al pronto soccorso",
+    "b": "Mettere il collirio",
+    "c": "Sciacquare gli occhi con acqua",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 218,
+    "testo": "Da chi possono essere venduti i prodotti fitosanitari ad uso professionale?",
+    "a": "Dalle rivendite autorizzate alla commercializzazione di sostanze chimiche",
+    "b": "Esclusivamente da distributori autorizzati",
+    "c": "Da chiunque sia autorizzato ad una attività commerciale purché le confezioni siano sigillate",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 219,
+    "testo": "Per poter vendere prodotti fitosanitari ad uso non professionale per prodotti edibili (PFnPE) è necessario essere muniti di certificato di abilitazione alla vendita ai sensi del d.lgs. 150/2012?",
+    "a": "Sì",
+    "b": "No",
+    "c": "No se gli acquirenti sono prevalentemente hobbysti",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 220,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Chiunque venda prodotti fitosanitari deve essere munito di un registro di carico e scarico, che deve riportare, alla voce scarico:",
+    "a": "nome dell’impresa produttrice, data di arrivo della merce, data di vendita",
+    "b": "nome della sostanza attiva venduta, ragione sociale della azienda acquirente, numero del certificato di abilitazione all’acquisto ed utilizzo di prodotti fitosanitari ad uso professionale dell’acquirente",
+    "c": "nome e quantitativo del prodotto venduto, data della vendita, estremi della dichiarazione di responsabilità dell’acquirente/numero o codice dell’abilitazione all’acquisto",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 221,
+    "testo": "Relativamente alle modalità di stoccaggio dei prodotti fitosanitari, qualora un contenitore sia danneggiato o perda occorre:",
+    "a": "inserirlo in un involucro impermeabile, portarlo al più vicino centro di raccolta di rifiuti urbani e consegnarlo unitamente alla Scheda di Sicurezza (SDS)",
+    "b": "sistemarlo in un contenitore a tenuta o con sovracontenitore, identificato con un etichetta recante il nome del prodotto, ubicato in luogo sicuro del magazzino lontano dagli altri prodotti",
+    "c": "qualora si tratti di un prodotto pericoloso per la salute si può smaltire tra i rifiuti urbani altrimenti occorre utilizzare sacchetti sterili di neoprene con la scritta “contenitore non originale” e procedere alla restituzione del prodotto al fornitore per consentire le operazioni di recupero",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 222,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Considerato che i DPI utilizzati dagli addetti ai trattamenti fitosanitari rientrano tra i DPI 3A categoria, il datore di lavoro deve anche",
+    "a": "sottoporre i lavoratori a corsi di formazione e informazione e addestramento",
+    "b": "sottoporre i lavoratori a corsi di formazione, informazione e sorveglianza sanitaria",
+    "c": "sottoporre i lavoratori a corsi di formazione, informazione",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 223,
+    "testo": "I documenti di registrazione delle vendite di prodotti fitosanitari per quanto tempo debbono essere conservati?",
+    "a": "5 anni",
+    "b": "1 anno",
+    "c": "Sino alla completa vendita delle scorte",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 224,
+    "testo": "Come è opportuno segnalare un campo trattato con prodotti fitosanitari?",
+    "a": "È un onere del Comune che deve essere avvisato in tempo utile dal proprietario del fondo",
+    "b": "Depositando sul perimetro del terreno trattato un numero sufficiente di contenitori originali del prodotto impiegato",
+    "c": "Applicando cartelli in numero sufficiente con avvertimenti idonei ai margini delle colture trattate",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 225,
+    "testo": "La nota informativa del DPI:",
+    "a": "certifica che il DPI è marcato CE",
+    "b": "contiene informazioni relative al deposito, impiego, pulizia, manutenzione, revisione, disinfezione, prestazioni, data e termine di scadenza, tipo da imballaggio da usare per il trasporto, il significato della marcatura",
+    "c": "contiene informazioni relative all’impiego e il significato della marcatura è uno strumento indispensabile ai fini fiscali",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 226,
+    "testo": "Prodotti fitosanitari a base di fungicidi possono essere utilizzati per il trattamento dei suoli?",
+    "a": "No, perché è molto elevato il rischio di inquinamento delle falde superficiali",
+    "b": "Solo quelli che hanno specifiche indicazioni in etichetta",
+    "c": "Solo quelli registrati per combattere il mal del piede",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 227,
+    "testo": "Ai fini della sicurezza individuale è più pericoloso utilizzare una irroratrice",
+    "a": "trainata",
+    "b": "a spalla ad alto volume",
+    "c": "a spalla a basso volume",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 228,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Quali sono i Requisiti Essenziali di Sicurezza (RES) che l’utilizzatore dei DPI deve verificare e il costruttore del DPI deve rispettare?",
+    "a": "Redazione della la presenza della dichiarazione di conformità, apposizione della marcatura CE anche sul DPI e sull’imballaggio e fornitura della nota informativa",
+    "b": "L’apposizione della marcatura CE sul DPI, sull’imballaggio e sulla dichiarazione di conformità",
+    "c": "Certificare la rispondenza ai RES del DPI nel certificato di conformità avendo la cura di indicare la norma specifica",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 229,
+    "testo": "Successivamente l’acquisto di prodotti fitosanitari, quali sono le fasi durante le quali un utilizzatore professionale deve indossare i DPI ?",
+    "a": "Trasporto, miscelazione/riempimento, applicazione e pulizia, eventualmente in fase di rientro in campo o raccolta",
+    "b": "Miscelazione/riempimento, applicazione e pulizia",
+    "c": "Miscelazione/riempimento, applicazione e pulizia, eventualmente in fase di rientro in campo",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 230,
+    "testo": "Ipotizzando che si debbano trattare 3.810 metri quadrati di terreno con un prodotto fitosanitario e la dose prescritta in etichetta sia di un litro per ettaro si dovrà:",
+    "a": "acquistare una confezione di mezzo litro, utilizzarla tutta in un unico trattamento e smaltire correttamente la confezione",
+    "b": "usare 0,38 litri e conservare la rimanenza",
+    "c": "se sono previsti 3 trattamenti per tutto il ciclo colturale con quel prodotto, acquistare una confezione da un litro e utilizzarla tutta in un solo trattamento",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 231,
+    "testo": "Quali sono i DPI di 1A categoria ?",
+    "a": "Sono quelli destinati a salvaguardare dai rischi di danni fisici di lieve entità",
+    "b": "Sono quelli che garantiscono una protezione del 95,5% del rischio specifico che proteggono",
+    "c": "Sono quelli che garantiscono la tenuta stagna del DPI, requisito indispensabile durante il trattamento",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 232,
+    "testo": "Durante l’attività di carico e scarico dei prodotti fitosanitari occorre avere la cura di",
+    "a": "Collocare i prodotti liquidi in alto e i solidi in basso nel caso di carichi sovrapposti",
+    "b": "Disporre i contenitori dei prodotti sempre con le chiusure rivolte verso l’alto, osservando le indicazioni riportate sugli imballaggi",
+    "c": "Rispettare entrambe le precedenti indicazioni",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 233,
+    "testo": "Relativamente ai requisiti dei locali deposito fitosanitari",
+    "a": "i pavimenti devono essere impermeabili e possibilmente lavabili e non avere inclinazioni eccessive che pregiudichino l’equilibrio del materiale stoccato e delle persone",
+    "b": "deve essere dotato di armadi dotati di mensole assorbenti di idonee dimensioni che permettano una corretta collocazione dei prodotti",
+    "c": "deve poter disporre di rubinetto con acqua fredda e calda",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 234,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Prima di miscelare due prodotti fitosanitari per un trattamento bisogna:",
+    "a": "leggere attentamente la voce “compatibilità” sulle due etichette",
+    "b": "preparare due soluzioni distinte e poi unirle per vedere che cosa succede",
+    "c": "preparare una dose doppia di acqua perché i prodotti sono due",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 235,
+    "testo": "Cosa determina la pratica della monocoltura con impiego di prodotti fitosanitari?",
+    "a": "Il rischio di selezione di erbe resistenti",
+    "b": "L’aumento di produzione",
+    "c": "Il miglioramento qualitativo della produzione",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 236,
+    "testo": "Un prodotto utilizzato contro la peronospora della vite può essere utilizzato contro la peronospora della patata?",
+    "a": "Sì, in quanto è un prodotto specifico contro la peronospora",
+    "b": "No, perché si tratta di una coltura frutticola e una orticola",
+    "c": "No, se non riporta in etichetta anche la patata come coltura autorizzata",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 237,
+    "testo": "Un prodotto fitosanitario, presente in magazzino nel momento in cui ne viene revocata l'autorizzazione, può comunque essere venduto?",
+    "a": "Sì, senza limiti di tempo",
+    "b": "Sì, entro il periodo stabilito dal Ministero della Salute",
+    "c": "Sì, senza limiti di tempo ma con l'obbligo di comunicazione al Ministero della Salute",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 238,
+    "testo": "ALLEGATO C RILASCIO DEL CERTIFICATO DI ABILITAZIONE ALL’ATTIVITA’ DI CONSULENTE DOMANDE DEL TEST D'ESAME DOMANDA RISPOSTA CORRETTA P.TI I Regolamenti di Polizia Rurale sono approvati:",
+    "a": "con delibera regionale",
+    "b": "dai Consigli comunali",
+    "c": "dai Consigli comunali e sottoposti a successiva approvazione della Regione",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 239,
+    "testo": "Un utilizzatore professionale incorre in sanzioni se non è in possesso della Scheda Dati di Sicurezza di un prodotto fitosanitario in fase di utilizzo?",
+    "a": "Sì",
+    "b": "Se non viene consegnata dal rivenditore non si incorre in nessuna sanzione",
+    "c": "No, la sanzione è prevista solo per il rivenditore",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 240,
+    "testo": "Quali sono i Siti che formano la Rete Natura 2000?",
+    "a": "I Siti di Importanza Comunitaria (SIC) e le Zone di Protezione Speciale (ZPS)",
+    "b": "I Siti di Importanza Comunitaria (SIC) e le Riserve naturali",
+    "c": "Le Zone di Protezione Speciale (ZPS) e i Parchi regionali e nazionali",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 241,
+    "testo": "Cosa deve verificare un agricoltore che affida i trattamenti fitosanitari ad un contoterzista?",
+    "a": "Almeno l’iscrizione alla Camera di commercio e il possesso del “certificato per utilizzatore professionale”",
+    "b": "L’iscrizione ad una associazione di categoria",
+    "c": "Che non abbia avuto condanne penali passate in giudicato per utilizzo improprio di prodotti fitosanitari",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 242,
+    "testo": "In caso di mancato rispetto delle indicazioni riportate nell’etichetta di un prodotto fitosanitario viene applicata:",
+    "a": "una diffida da parte dell’autorità competente",
+    "b": "una sanzione amministrativa, salvo che il fatto costituisca reato",
+    "c": "una sanzione penale fino a sei mesi",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 243,
+    "testo": "Chi impiega un prodotto fitosanitario in data successiva al termine stabilito per lo smaltimento delle scorte è punito con:",
+    "a": "una sanzione penale",
+    "b": "una sanzione amministrativa",
+    "c": "nessuna sanzione se il prodotto fitosanitario viene usato su una coltura riportata in etichetta",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 244,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Il registro dei trattamenti può essere compilato anche dall’utilizzatore dei prodotti fitosanitari diverso dal titolare dell’azienda?",
+    "a": "No, mai",
+    "b": "Sì",
+    "c": "Sì, ma in questo caso deve essere sottoscritto dal titolare al termine dell’anno solare",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 245,
+    "testo": "Per quanto tempo deve essere conservato il registro dei trattamenti?",
+    "a": "Solo per l’annata agraria a cui si riferiscono le registrazioni",
+    "b": "Per almeno tre anni successivi a quello a cui si riferiscono le registrazioni",
+    "c": "Per almeno cinque anni successivi a quello a cui si riferiscono le registrazioni",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 246,
+    "testo": "I Limiti Massimi dei Residui (LMR) sui prodotti destinati all’alimentazione sono fissati:",
+    "a": "dal Ministero della Salute con appositi decreti",
+    "b": "da Regolamenti UE",
+    "c": "da Decisioni della UE che i singoli Stati membri devono recepire",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 247,
+    "testo": "Il regolamento CLP suddivide i pericoli in:",
+    "a": "3 classi (pericoloso per la salute umana, pericoloso per l’ambiente, pericoloso per l’ambiente acquatico)",
+    "b": "4 classi (chimico-fisico, pericoloso per la salute umana, pericoloso per l’ambiente, supplementare)",
+    "c": "5 classi (tossicità acuta, cancerogenicità, pericolose per lo strato di ozono, pericoloso per l’ambiente acquatico, liquidi infiammabili e esplosivi)",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 248,
+    "testo": "Cos’è il codice CER?",
+    "a": "È il codice che identifica le tipologie di rifiuto all’interno del catalogo approvato dalle direttive europee",
+    "b": "È il numero seriale che identifica l’azienda certificata a livello europeo per lo smaltimento dei rifiuti agricoli",
+    "c": "È il codice attribuito all’azienda autorizzata alla gestione dei propri rifiuti",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 249,
+    "testo": "Una volta svuotato il contenitore del prodotto fitosanitario è bene",
+    "a": "togliere l’etichetta per facilitare il recupero del materiale di cui è fatto l’imballaggio (plastica, cartone, vetro, etc.)",
+    "b": "lasciare integro l’imballaggio per poter recuperare le informazioni sul contenuto (tracciabilità) ed evitare la dispersione delle sostanze inquinanti nell’ambiente",
+    "c": "ridurre di volume l’imballaggio per diminuire la possibilità di dispersione delle sostanze inquinanti nell’ambiente",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 250,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Che cos’è la scheda di sicurezza?",
+    "a": "È il manuale d’uso che descrive il corretto utilizzo di una attrezzatura",
+    "b": "È un documento che elenca componenti, pericoli per la salute dell’uomo e dell’ambiente, indicazioni su trasporto e smaltimento di un dato prodotto chimico",
+    "c": "È un documento che elenca le modalità di utilizzo dei DPI e che indica, fra l’altro, fabbricante e classe di efficienza",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 251,
+    "testo": "Il registro dei trattamenti deve essere compilato solo per i trattamenti con prodotti fitosanitari sulle colture agricole?",
+    "a": "No, anche per la difesa delle derrate alimentari e per gli impieghi extra-agricoli",
+    "b": "No, anche per la difesa delle derrate alimentari, per i trattamenti al bestiame allevato e per gli impieghi extra-agricoli",
+    "c": "No, anche per gli impieghi extra-agricoli e, limitatamente alle aziende ricadenti in ZVN, per le concimazioni azotate",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 252,
+    "testo": "L’uso del mezzo aereo in Piemonte è sempre consentito?",
+    "a": "Sì, sempre",
+    "b": "No, è vietato salvo autorizzazione, in deroga, per la difesa ordinaria e per contrastare un’emergenza fitosanitaria",
+    "c": "Sì, solo sulla vite",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 253,
+    "testo": "Considerato che i DPI utilizzati dagli addetti ai trattamenti fitosanitari rientrano tra i DPI 3A categoria, il datore di lavoro deve anche",
+    "a": "sottoporre i lavoratori a corsi di formazione e addestramento",
+    "b": "sottoporre i lavoratori a corsi di formazione, informazione e sorveglianza sanitaria",
+    "c": "sottoporre i lavoratori a corsi di formazione",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 254,
+    "testo": "I contenitori usati dei prodotti fitosanitari, conferiti a una ditta specializzata, devono: .",
+    "a": "essere accompagnati solo dalla bolla di trasporto",
+    "b": "essere accompagnati dal formulario di identificazione dei rifiuti",
+    "c": "essere accompagnati dalla fattura di acquisto",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 255,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Che cosa indicano le frasi H in una etichetta?",
+    "a": "Il pericolo connesso alla manipolazione ed utilizzo di un prodotto fitosanitario",
+    "b": "Il rischio connesso alla manipolazione ed utilizzo di un prodotto fitosanitario",
+    "c": "Il divieto di utilizzare il prodotto in serre che hanno un’altezza inferiore a 2,1 metri",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 256,
+    "testo": "Esiste un divieto legale d’impiego dei prodotti fitosanitari in aree di rispetto intorno a pozzi o sorgenti di acque destinate al consumo umano?",
+    "a": "Sì, di norma entro un raggio di 200 metri",
+    "b": "Nessun divieto se si è al di fuori di aree vulnerabili da nitrati (ZVN)",
+    "c": "Sì, entro un raggio di 50 metri salvo deroghe specifiche",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 257,
+    "testo": "A quale categoria europea appartengono i DPI per il rischio d’esposizione a prodotti fitosanitari?",
+    "a": "Alla prima categoria",
+    "b": "Alla seconda categoria",
+    "c": "Alla terza categoria",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 258,
+    "testo": "L’addestramento per l’impiego dei DPI per le vie respiratorie negli ambienti di lavoro deve essere compiuto da:",
+    "a": "un tecnico qualificato",
+    "b": "un ispettore del lavoro",
+    "c": "un rappresentante dei lavoratori per la sicurezza",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 259,
+    "testo": "Un DPI per la protezione del corpo o delle mani rispetta i requisiti essenziali di salute e di sicurezza quando:",
+    "a": "possiede la marcatura CE, la nota informativa scritta che indichi che è in grado di proteggere la cute dal contatto con sostanze chimiche ed è stato effettuato un addestramento all’impiego da un formatore qualificato",
+    "b": "possiede la marcatura CE ed è stato effettuato un addestramento all’impiego da un formatore qualificato",
+    "c": "possiede la marcatura, la dichiarazione di conformità CE e la nota informativa scritta che indica che è in grado di proteggere in caso di contatto con prodotti fitosanitari",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 260,
+    "testo": "Cosa occorre fare dell’acqua di lavaggio derivante dalla bonifica dei contenitori vuoti di prodotti fitosanitari?",
+    "a": "È possibile scaricarla nella vasca dei reflui zootecnici",
+    "b": "Deve essere versata nella miscela preparata per effettuare il trattamento",
+    "c": "È sempre vietato distribuirla nei terreni coltivati",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 261,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Quando in etichetta è riportata una fascia di rispetto di 30 metri dai corpi idrici:",
+    "a": "occorre preparare la miscela al di fuori di una fascia di 30 metri da un corpo idrico",
+    "b": "occorre lasciare una fascia non trattata di almeno 30 metri fra la coltura e un corpo idrico",
+    "c": "è possibile utilizzare un prodotto fitosanitario solo se la falda acquifera ha una profondità pari o maggiore a 30 metri",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 262,
+    "testo": "Le fasce tampone vegetate sono:",
+    "a": "Le distanze stabilite nelle etichette dei prodotti fitosanitari, rispetto alle aree frequentate dalla popolazione e dai gruppi vulnerabili",
+    "b": "Le fasce tampone inerbite, con o senza siepi, realizzate con le misure agro ambientali del psr, ai fini della tutela della biodiversità",
+    "c": "Fasce di terreno costituite da vegetazione erbacea decorrenti lungo corpi idrici al fine di limitare principalmente il ruscellamento",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 263,
+    "testo": "Al fine di poter raccogliere eventuali sversamenti (perdite accidentali), il deposito dei prodotti fitosanitari deve disporre:",
+    "a": "di un sistema di contenimento, costituito da apposita vasca per i reflui, di capacità superiore almeno al 10% dei prodotti stoccati",
+    "b": "di pareti e pavimento lavabile e un sistema di contenimento, costituito da apposita vasca per i reflui, di capacità superiore almeno al 110% dei prodotti stoccati",
+    "c": "di sistemi di contenimento in modo da evitare che il prodotto o le acque di lavaggio possano contaminare l’ambiente o la rete fognaria",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 264,
+    "testo": "Il deposito di prodotti fitosanitari deve essere ubicato:",
+    "a": "tenendo conto delle specifiche disposizioni in materia di protezione delle acque",
+    "b": "ad almeno 200 metri di distanza dai corpi idrici superficiali",
+    "c": "ad almeno 200 metri di distanza da eventuali punti di prelievo delle acque per il consumo umano",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 265,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Quanto tempo è necessario attendere prima di accedere, senza DPI, ad un campo trattato con prodotti fitosanitari?",
+    "a": "Almeno 48 ore, se non indicato diversamente in etichetta",
+    "b": "Almeno il tempo dato dall’intervallo di sicurezza",
+    "c": "Almeno 72 ore, se non indicato diversamente dall’etichetta",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 266,
+    "testo": "Il lavaggio e la conservazione delle mele in post raccolta modificano l’intervallo di sicurezza di un prodotto fitosanitario applicato in campo?",
+    "a": "Sì, l’intervallo di sicurezza si azzera",
+    "b": "No, l’intervallo di sicurezza rimane uguale",
+    "c": "Sì, l’intervallo di sicurezza viene ridotto",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 267,
+    "testo": "In quali dei seguenti luoghi non può essere effettuato il “deposito temporaneo” dei rifiuti?",
+    "a": "In un luogo custodito presso l’abitazione civile dell’imprenditore agricolo o del legale rappresentante dell’impresa",
+    "b": "Nel deposito aziendale dei prodotti fitosanitari, anche se rifiuti e prodotti fitosanitari sono tenuti separati",
+    "c": "In un sito nella disponibilità giuridica della cooperativa agricola o del consorzio agrario di cui l’imprenditore agricolo è socio",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 268,
+    "testo": "Al momento di togliere i guanti dopo il trattamento con prodotti fitosanitari, è opportuno...",
+    "a": "sfilarseli rapidamente uno alla volta rovesciandoli",
+    "b": "farseli sfilare da un’altra persona",
+    "c": "sfilarseli contemporaneamente a poco a poco aiutandosi ogni volta con la mano protetta",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 269,
+    "testo": "Cosa significa il parametro della DL50 (Dose Letale 50)?",
+    "a": "Il 50% del prodotto che può essere letale",
+    "b": "La dose che in laboratorio uccide il 50% degli animali sottoposti a trattamento",
+    "c": "La dose da diluire al 50% per avere un’azione letale",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 270,
+    "testo": "Le formulazioni in granuli possono essere maneggiate a mani nude?",
+    "a": "Sì",
+    "b": "No",
+    "c": "Solamente se c’è acqua per lavarsi",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 271,
+    "testo": "Trattamenti effettuati con prodotti fitosanitari su colture in pre-fioritura possono essere dannosi per le api?",
+    "a": "Solo con alcuni fungicidi e nematocidi sistemici",
+    "b": "Sì, sempre",
+    "c": "Solo con alcuni insetticidi sistemici",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 272,
+    "testo": "Quando l’operatore agricolo miscela due o più prodotti fitosanitari con intervalli di sicurezza diversi, dopo quanti giorni può effettuare la raccolta?",
+    "a": "Dopo il numero di giorni indicati sul prodotto con l’intervallo di sicurezza più lungo",
+    "b": "Dopo il numero di giorni indicati sul prodotto con l’intervallo di sicurezza più breve",
+    "c": "Dopo un numero di giorni derivanti dalla media ponderata dell’intervallo di sicurezza dei prodotti miscelati e dalla loro relativa concentrazione",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 273,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI In caso di trattamenti in serra effettuati da un operatore, quali mezzi di protezione individuale delle vie respiratorie è opportuno utilizzare?",
+    "a": "Casco elettroventilato",
+    "b": "Facciale filtrante",
+    "c": "Facciale intera",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 274,
+    "testo": "Nei trattori, la cabina pressurizzata con sistema di filtraggio:",
+    "a": "è un dispositivo di protezione individuale",
+    "b": "non è un dispositivo di protezione collettiva",
+    "c": "è un dispositivo di protezione collettiva assimilabile al casco elettroventilato",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 275,
+    "testo": "Una fisiopatia è un danno alle piante che può derivare da:",
+    "a": "agenti infettivi e insetti",
+    "b": "condizioni ambientali non favorevoli",
+    "c": "micoplasmi",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 276,
+    "testo": "Le manifestazioni provocate dai batteri sulle piante sono spesso rappresentate da:",
+    "a": "maculature, gocce di essudato, marciumi molli",
+    "b": "presenza di muffe in genere di colore bianco-grigiastro",
+    "c": "presenza di decolorazioni, anulature, striature con colorazioni anomale",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 277,
+    "testo": "Per controllare i fitoplasmi che causano la flavescenza dorata della vite occorre:",
+    "a": "utilizzare prodotti fitosanitari attivi contro i fitoplasmi",
+    "b": "utilizzare insetticidi attivi contro rincoti omotteri",
+    "c": "utilizzare prodotti fitosanitari biostimolanti",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 278,
+    "testo": "Gli acari parassiti delle piante:",
+    "a": "causano prevalentemente decolorazioni, bronzature fogliari, rugginosità sui frutti",
+    "b": "causano decolorazioni ed erosioni fogliari, oltre all’accartocciamento delle foglie",
+    "c": "arrecano danni principalmente in quanto vettori di virosi",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 279,
+    "testo": "I fitoseidi sono:",
+    "a": "insetti predatori di acari dannosi",
+    "b": "acari predatori di acari dannosi",
+    "c": "insetti predatori di insetti dannosi",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 280,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Il livello volontario della difesa integrata, comporta:",
+    "a": "il rispetto di disciplinari che prevedono limitazioni nell’impiego dei prodotti fitosanitari più restrittive rispetto alle norme di legge",
+    "b": "la riduzione del numero di interventi effettuati e dei prodotti fitosanitari pari al 30% rispetto ai prodotti fitosanitari utilizzati negli anni precedenti e l’obbligo della rotazione colturale",
+    "c": "solo l’obbligo della rotazione colturale.",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 281,
+    "testo": "Che cosa si intende per soglia di tolleranza?",
+    "a": "la quantità di residuo ammessa dalla legge sull’alimento",
+    "b": "la densità massima di popolazione del fitofago sopportata dalla coltura senza diminuzione significativa del danno economico",
+    "c": "la quantità di prodotti fitosanitari tollerata dalla pianta",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 282,
+    "testo": "Quando si raggiunge la soglia economica di intervento?",
+    "a": "Nel momento in cui, in base all’andamento del prezzo del gasolio agricolo, risulta meno costoso effettuare il trattamento",
+    "b": "Nel momento in cui la presunta perdita di prodotto supera il costo del trattamento",
+    "c": "Nel momento in cui arriva l’epoca prevista per iniziare i trattamenti su una determinata coltura contro uno specifico parassita",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 283,
+    "testo": "Gli scopazzi del melo (Apple proliferation) sono una malattia da quarantena?",
+    "a": "No",
+    "b": "Sì, in passato",
+    "c": "Sì",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 284,
+    "testo": "L’Erwinia amylovora è:",
+    "a": "un fungo",
+    "b": "un batterio",
+    "c": "un virus",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 285,
+    "testo": "La ticchiolatura del pero è causata da:",
+    "a": "un batterio",
+    "b": "un micete",
+    "c": "un insetto",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 286,
+    "testo": "Che cos’è il disorientamento sessuale?",
+    "a": "È un sinonimo di confusione sessuale",
+    "b": "È una tecnica che tende a “saturare” l’ambiente con feromoni sessuali",
+    "c": "È una tecnica che crea delle false tracce di feromoni femminili",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 287,
+    "testo": "Che cos’è la confusione sessuale?",
+    "a": "È un sinonimo di disorientamento sessuale",
+    "b": "È una tecnica che tende a “saturare” l’ambiente con feromoni sessuali",
+    "c": "È una tecnica che crea delle false tracce di feromoni femminili",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 288,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Gli insetti ausiliari...",
+    "a": "si comportano come antagonisti di insetti dannosi alle colture",
+    "b": "proteggono le colture da attacchi di acari",
+    "c": "favoriscono l’impollinazione incrociata delle piante spontanee e di quelle di interesse agrario",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 289,
+    "testo": "Quali vantaggi comporta il diserbo meccanico in pre-emergenza in sostituzione di quello chimico?",
+    "a": "Economici",
+    "b": "Ambientali",
+    "c": "Economici e ambientali insieme",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 290,
+    "testo": "Quali fenomeni si possono incontrare impiegando un erbicida a dose più alta di quella riportata in etichetta?",
+    "a": "Fitotossicità per la coltura",
+    "b": "Aumento della produzione, perché si eliminano tutte le infestanti",
+    "c": "Nessuno, se dato in pre-semina",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 291,
+    "testo": "I nematodi fitoparassiti possono trasmettere virosi?",
+    "a": "Sì, sempre",
+    "b": "No, mai",
+    "c": "Solo alcune specie sono in grado di trasmettere determinati virus",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 292,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Quale fra i seguenti è un possibile mezzo di previsione delle infezioni fungine e quindi delle necessità di trattamenti?",
+    "a": "Il controllo dei parametri meteorologici",
+    "b": "Il calendario lunare",
+    "c": "Il controllo del colore delle foglie",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 293,
+    "testo": "Che cosa sono i disciplinari di produzione integrata?",
+    "a": "Sono indicazioni impartite a livello comunitario relative allo smaltimento integrato e differenziato dei rifiuti prodotti in agricoltura",
+    "b": "Sono linee tecniche regionali che mirano ad ottenere prodotti agricoli minimizzando l’uso di sostanze chimiche, per aumentare la sicurezza per l’ambiente e la salute.",
+    "c": "Sono i registri su cui vengono riportati gli interventi fitosanitari eseguiti annualmente, integrati dai dati relativi alle irrigazioni e alle concimazioni",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 294,
+    "testo": "A che cosa servono i modelli previsionali?",
+    "a": "A calcolare il quantitativo di prodotto fitosanitario da distribuire, in relazione alla superficie fogliare da irrorare",
+    "b": "A prevedere l’evoluzione delle perturbazioni meteorologiche nel breve periodo (3-5 giorni)",
+    "c": "A razionalizzare le strategie di difesa ed ottimizzare il posizionamento dei trattamenti",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 295,
+    "testo": "Come funziona il metodo della cattura massale?",
+    "a": "Attraverso catture di massa di maschi, con l’uso di un numero consistente di trappole",
+    "b": "Con trappole in grado di catturare maschi e femmine di tutti gli insetti presenti nel frutteto",
+    "c": "Con la distribuzione di consistenti quantitativi di insetticidi a largo spettro d’azione",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 296,
+    "testo": "A che cosa è dovuta la “stanchezza” del terreno?",
+    "a": "Alle lavorazioni del terreno effettuate quando il suolo aveva un eccesso di umidità",
+    "b": "All’uso continuo di geo-disinfestanti",
+    "c": "Al continuo ripetersi della stessa coltura sullo stesso terreno",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 297,
+    "testo": "Gli attacchi di acari sono favoriti da:",
+    "a": "condizioni climatiche caldo umide e piogge frequenti",
+    "b": "concimazioni azotate e irrigazioni eccessive",
+    "c": "temperature elevate e situazioni di stress idrico",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 298,
+    "testo": "Con gli insetticidi di impiego agricolo possono essere trattati i parassiti degli animali?",
+    "a": "Sì, solamente sugli animali al pascolo",
+    "b": "No, mai",
+    "c": "Sì, ma solo su prescrizione del veterinario",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 299,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI I corroboranti sono:",
+    "a": "sostanze di origine naturale, diverse dai fertilizzanti, che migliorano la resistenza delle piante nei confronti degli organismi nocivi e le proteggono da danni non provocati da parassiti",
+    "b": "coadiuvanti di prodotti fitosanitari che favoriscono una maggior copertura della superficie irrorata e aumentano la resistenza al dilavamento",
+    "c": "sostanze che servono a ridurre la concentrazione della sostanza attiva poiché ne aumentano l’efficacia",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 300,
+    "testo": "Cosa sono i fitoregolatori?",
+    "a": "Sostanze di origine naturale che hanno lo scopo di regolare l’efficacia delle sostanze attive",
+    "b": "Prodotti impiegati per la concia delle sementi",
+    "c": "Prodotti fitosanitari che promuovono o inibiscono determinati processi naturali delle piante",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 301,
+    "testo": "In base alla modalità d’azione, quali erbicidi possono influire negativamente sulla coltura che segue quella trattata?",
+    "a": "Di contatto (disseccanti).",
+    "b": "Antigerminello (residuali).",
+    "c": "Ad assorbimento fogliare sistemico",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 302,
+    "testo": "Che cosa indica la persistenza d’azione di un prodotto fitosanitario?",
+    "a": "La capacità di non essere dilavato dalla pioggia",
+    "b": "La capacità di essere attivo nel tempo, nei confronti delle avversità per cui è registrato",
+    "c": "La capacità di agire anche durante il riposo vegetativo di una pianta",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 303,
+    "testo": "L’intervallo di sicurezza di un prodotto fitosanitario varia se viene diminuita la dose di impiego?",
+    "a": "Diminuisce se si aumenta la quantità d’acqua impiegata",
+    "b": "Diminuisce in modo inversamente proporzionale alla concentrazione",
+    "c": "Non varia",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 304,
+    "testo": "I prodotti antideriva sono:",
+    "a": "concimi formulati appositamente per essere utilizzati come antideriva",
+    "b": "prodotti in grado di modificare la dimensione delle gocce e che sono sempre contenuti nei formulati commerciali",
+    "c": "prodotti fitosanitari autorizzati per tale impiego",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 305,
+    "testo": "Che cosa si intende per limite massimo di residui?",
+    "a": "Il residuo massimo di sostanza attiva tollerato sui prodotti agricoli freschi o sulle derrate immesse al consumo",
+    "b": "La quantità massima di prodotto fitosanitario che è possibile riscontrare nelle falde acquifere superficiali",
+    "c": "Il limite massimo di prodotto fitosanitario avanzato alla fine del trattamento che si può scaricare nei corsi d’acqua",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 306,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Se si effettuano trattamenti della frutta in post-raccolta, prima di immetterla sul mercato è necessario",
+    "a": "pulirla in maniera che venga ridotta la quantità di sostanza attiva rilevabile",
+    "b": "rispettare il tempo di rientro",
+    "c": "rispettare assolutamente i tempi di carenza",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 307,
+    "testo": "I prodotti fitosanitari non professionali per piante edibili (PFnPE):",
+    "a": "possono essere acquistati esclusivamente da coloro che possiedono il certificato per utilizzatore professionale",
+    "b": "possono essere acquistati sia dagli utilizzatori non professionali che da coloro che possiedono il certificato per utilizzatore professionale",
+    "c": "possono essere acquistati ovunque e solo dagli utilizzatori non professionali",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 308,
+    "testo": "È consigliato utilizzare i prodotti fungicidi con finalità eradicanti?",
+    "a": "Sì, perché si interviene solo quando la malattia è presente sulla coltura e si evitano trattamenti inutili",
+    "b": "No, perché il trattamento così effettuato risulta eccessivamente costoso",
+    "c": "No, perché si può incorrere nell’insorgenza di fenomeni di resistenza del patogeno",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 309,
+    "testo": "É consigliabile fare un trattamento insetticida preventivo?",
+    "a": "Sì, in quanto si impedisce l’eventuale diffusione dell’infestazione",
+    "b": "No, perché non è presente il bersaglio cui è diretto il trattamento",
+    "c": "No, perché rappresenta un onere troppo elevato per l’agricoltore",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 310,
+    "testo": "Cos’è l’azione citotropica segnalata nell’etichetta di alcuni prodotti?",
+    "a": "È l’azione di penetrazione della sostanza attiva nei tessuti vegetali",
+    "b": "È la capacità della sostanza attiva di traslocare all’interno del sistema linfatico della pianta",
+    "c": "È l’azione di copertura svolta della sostanza attiva sulla vegetazione",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 311,
+    "testo": "Quando un prodotto fitosanitario svolge un’azione citotropica- translaminare?",
+    "a": "Quando è capace di penetrare nelle foglie e di traslocare a livello sistemico nel resto della pianta",
+    "b": "Quando è capace di penetrare nelle foglie e di raggiungere la pagina opposta a quella direttamente interessata dal trattamento",
+    "c": "Quando ha una traslocazione esclusivamente basipeta",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 312,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Come avviene la valutazione della soglia di intervento?",
+    "a": "Valutando la scadenza del precedente intervento fitosanitario in base alle caratteristiche del prodotto utilizzato",
+    "b": "Attraverso monitoraggi e campionamenti di campo effettuati con procedura standard e ripetibile",
+    "c": "Dividendo il numero di piante presenti nel campo coltivato per il numero di trattamenti fatti in un anno",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 313,
+    "testo": "Formulati diversi contenenti la stessa sostanza attiva possono riportare frasi di rischio differenti?",
+    "a": "No",
+    "b": "Dipende dalla taglia della confezione",
+    "c": "Si",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 314,
+    "testo": "Qual è la caratteristica di un fungicida sistemico?",
+    "a": "La capacità di agire sistematicamente nei confronti di tutte le avversità fungine presenti sulla pianta",
+    "b": "Di essere molto pericoloso per il sistema respiratorio dell’operatore che effettua il trattamento",
+    "c": "La capacità di essere assorbito dai tessuti vegetali e di trasferirsi per via linfatica nella pianta",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 315,
+    "testo": "Fra le seguenti modalità d’azione degli insetticidi quale è la più selettiva?",
+    "a": "Per contatto",
+    "b": "Per ingestione",
+    "c": "Per asfissia",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 316,
+    "testo": "Un prodotto fitosanitario registrato contro uno specifico fitofago sul melo, può essere utilizzato anche contro lo stesso fitofago sul pesco?",
+    "a": "Sì, in quanto è un prodotto fitosanitario specifico contro quel fitofago",
+    "b": "No, se non riporta in etichetta anche il pesco come coltura autorizzata",
+    "c": "Solo se il fitofago crea danni rilevanti sul pesco e non esistono in commercio prodotti registrati su pesco",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 317,
+    "testo": "Secondo la classificazione ISO, a parità di colore e alla stessa pressione, eroga una portata maggiore l’ugello:",
+    "a": "a cono",
+    "b": "a ventaglio",
+    "c": "la portata è la medesima per entrambi",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 318,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Il dispositivo antigoccia serve ad evitare:",
+    "a": "il gocciolamento dagli ugelli subito dopo lo spegnimento del motore della trattrice",
+    "b": "il gocciolamento della miscela fitoiatrica dalla vegetazione",
+    "c": "il gocciolamento dagli ugelli subito dopo la chiusura del circuito idraulico",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 319,
+    "testo": "Ai fini della lavabilità interna del serbatoio quale fra i seguenti è il materiale meno indicato?",
+    "a": "Acciaio inox",
+    "b": "Vetroresina",
+    "c": "Polietilene",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 320,
+    "testo": "In quale tipologia di ugelli si trova la camera di turbolenza?",
+    "a": "In tutte le tipologie",
+    "b": "Negli ugelli a cono",
+    "c": "Negli ugelli ventaglio e a specchio",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 321,
+    "testo": "A cosa serve la corrente d’aria generata dal ventilatore nelle irroratrici a polverizzazione per pressione?",
+    "a": "Ad aumentare la polverizzazione delle gocce",
+    "b": "A facilitare il trasporto delle gocce sul bersaglio",
+    "c": "A raffreddare il corpo macchina",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 322,
+    "testo": "Una irroratrice nuova marcata CE con quale serbatoio deve essere equipaggiata (oltre a quello della soluzione da irrorare)?",
+    "a": "Serbatoio lavamani",
+    "b": "Nessun altro serbatoio",
+    "c": "Serbatoio lavaimpianto",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 323,
+    "testo": "Qual è il materiale di fabbricazione migliore di un ugello dal punto di vista della resistenza all’usura?",
+    "a": "La plastica",
+    "b": "L’acciaio temprato",
+    "c": "La ceramica",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 324,
+    "testo": "Quale vantaggio consente un’irroratrice con sistema di distribuzione a torretta?",
+    "a": "Avvicinare il punto di erogazione al bersaglio",
+    "b": "Ridurre la potenza assorbita",
+    "c": "Migliorare la penetrazione dell’aria all’interno della chioma rispetto all’atomizzatore convenzionale",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 325,
+    "testo": "A quale funzione assolve il dispositivo di isolamento del filtro?",
+    "a": "Consente di ispezionare il filtro con serbatoio pieno senza perdita di liquido eccetto quello presente all’interno del filtro stesso",
+    "b": "Consente di isolare il filtro dall’ambiente esterno",
+    "c": "Permette di creare un vuoto d’aria necessario per la funzionalità del filtro",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 326,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Quale irroratrice fra le seguenti è la più indicata per minimizzare le perdite di prodotto a terra e per deriva?",
+    "a": "Irroratrice a tunnel con recupero",
+    "b": "Irroratrice a torretta",
+    "c": "Irroratrice scavallante",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 327,
+    "testo": "L’attestato di funzionalità dell’irroratrice viene:",
+    "a": "rilasciato al proprietario della macchina nel caso di superamento del controllo funzionale",
+    "b": "inviato all’ufficio competente per l’inserimento dei dati del controllo funzionale nel fascicolo aziendale",
+    "c": "rilasciato all’utilizzatore della macchina a condizione che lo stesso provveda a effettuare entro un mese le eventuali riparazioni prescritte",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 328,
+    "testo": "Quali sono le tipologie di ugelli più idonee per i trattamenti fungicidi su frumento in prefioritura?",
+    "a": "A doppio ventaglio",
+    "b": "A ventaglio",
+    "c": "A cono",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 329,
+    "testo": "Quali sono le tipologie di ugelli più idonee per il diserbo di pre- emergenza?",
+    "a": "A cono",
+    "b": "A ventaglio",
+    "c": "A ventaglio antideriva",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 330,
+    "testo": "Una barra irroratrice con manica d’aria, opportunamente regolata, è consigliata per:",
+    "a": "favorire la penetrazione del prodotto distribuito nella coltura erbacea in atto",
+    "b": "per i trattamenti di diserbo di pre-emergenza",
+    "c": "in tutte le condizioni, per ridurre la deriva",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 331,
+    "testo": "Entro quanti anni dall’acquisto a nuovo bisogna sottoporre una irroratrice al controllo funzionale?",
+    "a": "3 anni",
+    "b": "4 anni",
+    "c": "2 anni se è utilizzata da un contoterzista",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 332,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Nel caso di utilizzo dei filtri combinati per polveri e vapori organici, questi come devono essere posizionati?",
+    "a": "È indifferente",
+    "b": "Sul corpo della maschera deve essere montato il filtro per polveri e sul filtro per polveri deve essere montato il filtro per vapori organici",
+    "c": "Sul corpo della maschera deve essere montato il filtro per vapori organici e sul filtro per vapori organici deve essere montato il filtro per polveri",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 333,
+    "testo": "Nelle aree molto sensibili o “specifiche” è sempre vietato l’uso di prodotti fitosanitari?",
+    "a": "Nelle aree specifiche il loro uso è sempre vietato",
+    "b": "Nelle aree specifiche il loro uso non è mai vietato",
+    "c": "Nelle aree specifiche il loro uso può essere vietato o ridotto al minimo",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 334,
+    "testo": "Nel caso in cui un conto terzista distribuisca prodotti fitosanitari ad uso professionale in ambito extra agricolo, il conto terzista:",
+    "a": "deve annotare il trattamento sul registro dei trattamenti del cliente o consegnare la scheda di trattamento",
+    "b": "non è necessario che annoti il trattamento sul registro o consegni la scheda essendo in ambito extra agricolo",
+    "c": "annoti il trattamento sul registro dei trattamenti del conto terzista",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 335,
+    "testo": "L’obbligo di segnalazione del trattamento in aree extra-agricole frequentate dalla popolazione",
+    "a": "non è necessario se il trattamento viene effettuato fra le ore 0.00 e le ore 4.00, ai sensi del D. Lgs 150 del 2012",
+    "b": "è sempre necessario",
+    "c": "non è necessario in quanto non vengono trattate piante edibili",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 336,
+    "testo": "Una irroratrice utilizzata esclusivamente per trattamenti con prodotti fitosanitari ad uso professionale in aree extra agricole",
+    "a": "deve essere sottoposta a controllo funzionale",
+    "b": "deve essere sottoposta a una taratura ogni 4 mesi",
+    "c": "deve essere sottoposta a una taratura settimanale nel periodo di massimo impiego",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 337,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Nel caso in cui un imprenditore agricolo debba effettuare trattamenti con prodotti fitosanitari ad uso professionale in aree extra agricole di proprietà comunale:",
+    "a": "può utilizzare prodotti fitosanitari registrati solo su colture agricole",
+    "b": "deve utilizzare i DPI in base alle indicazioni di pericolo riportate sull’etichetta del prodotto fitosanitario utilizzato",
+    "c": "deve registrare i trattamenti effettuati sul registri dei trattamenti della propria azienda agricola solo nel caso in cui abbia utilizzato mezzi propri",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 338,
+    "testo": "I trattamenti con prodotti fitosanitari ad uso professionale in aree extra agricole possono essere effettuati:",
+    "a": "solo da personale in possesso del certificato di utilizzatore professionale",
+    "b": "solo da imprenditori agricoli e dipendenti di aziende agricole in possesso del certificato di utilizzatore professionale",
+    "c": "solo da personale dipendente di aziende non agricole, ma operanti in settori per cui è necessario l’utilizzo di prodotti fitosanitari, in in possesso del certificato di utilizzatore professionale",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 339,
+    "testo": "Ai sensi del D. Lgs 150/2012 chi è esentato dalla compilazione del registro dei trattamenti?",
+    "a": "Colui che utilizza prodotti fitosanitari esclusivamente per il trattamento delle derrate alimentari",
+    "b": "Colui che utilizza prodotti fitosanitari esclusivamente in orti e giardini familiari il cui raccolto è destinato al consumo proprio",
+    "c": "L’imprenditore agricolo che utilizza prodotti fitosanitari esclusivamente su colture orticole e frutticole e che ha un un fatturato annuo inferiore ai 7.000 euro",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 340,
+    "testo": "Ai sensi del D. Lgs 150/2012 un consulente può compilare il registro dei trattamenti?",
+    "a": "Sì, previa comunicazione alla Regione",
+    "b": "Sì, ma il registro dei trattamenti deve essere firmato dal titolare dell’azienda",
+    "c": "Sì, solo nel caso in cui il consulente sia dipendente di un CAA e il CAA abbia notificato il fatto alla ASL di riferimento",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 341,
+    "testo": "In caso di trattamento con prodotti fitosanitari ad uso professionale effettuato da un conto terzi, quale delle seguenti affermazioni non è vera?",
+    "a": "Il registro dei trattamenti può essere compilato dal conto terzista",
+    "b": "Il registro dei trattamenti deve essere sottoscritto dal conto terzista",
+    "c": "Il registro dei trattamenti deve essere conservato presso l’azienda che conduce i terreni",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 342,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Un Comune, in caso faccia effettuare a una ditta privata dei trattamenti con  prodotti fitosanitari ad uso professionale nelle aree di sua competenza, deve dotarsi di registro dei trattamenti?",
+    "a": "No, il registro deve essere tenuto dalla ditta committente",
+    "b": "No, ma deve comunicare preventivamente all’ASL la data e il luogo in cui viene effettuato il trattamento, nonché il prodotto fitosanitario utilizzato, i riferimenti della ditta committente e il nominativo del responsabile del cantiere",
+    "c": "Si",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 343,
+    "testo": "Sono esentati dai controlli periodici funzionali i seguenti macchinari utilizzati esclusivamente per trattamenti con prodotti fitosanitari in aree extra agricole:",
+    "a": "irroratrici portatili e spalleggiate, azionate dall’operatore, con serbatoio in pressione e dotate di pompa a leva manuale",
+    "b": "irroratrici a polverizzazione per pressione senza ventilatore",
+    "c": "irroratrici portatili e spalleggiate, azionate dall’operatore, a motore",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 344,
+    "testo": "Quale delle seguenti affermazioni, relative a irrorazioni con prodotti fitosanitari in aree frequentate dalla popolazione o da gruppi vulnerabili, è vera:",
+    "a": "è vietato utilizzare prodotti fitosanitari con tempo di rientro superiore alle 48 ore",
+    "b": "è vietato utilizzare prodotti fitosanitari ad uso professionale",
+    "c": "possono effettuare trattamenti con prodotti fitosanitari ad uso professionale solo le ditte specializzate in giardinaggio e disinfestazione",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 345,
+    "testo": "Alcuni prodotti fitosanitari ad uso professionale possono essere impiegati per trattamenti di zone non agricole?",
+    "a": "Sì, sempre",
+    "b": "No",
+    "c": "Solo quando è specificamente indicato in etichetta",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 346,
+    "testo": "Se un utilizzatore professionale utilizza prodotti fitosanitari in modo difforme da quanto è riportato in etichetta, può subire delle decurtazioni del Pagamento Unico?",
+    "a": "No",
+    "b": "Sì, in quanto si configura come violazione della condizionalità",
+    "c": "No, però è punito con una sanziona amministrativa che va da un minimo di 500 euro a un massimo di 1.500 euro",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 347,
+    "testo": "Per evitare che insorgano fenomeni di resistenza a seguito di ripetuti trattamenti con fungicidi devo:",
+    "a": "usare la dose minima del fungicida aumentando il numero di trattamenti",
+    "b": "usare la dose massima del fungicida diminuendo il numero di trattamenti",
+    "c": "tenere conto della classificazione del fungicida sviluppata dal FRAC",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 348,
+    "testo": "DOMANDA RISPOSTA CORRETTA P.TI Il Sistema di Qualità Nazionale di Produzione Integrata (SQNPI):",
+    "a": "certifica che la produzione è stata ottenuta in conformità a norme tecniche di produzione integrata",
+    "b": "certifica che il prodotto in commercio è privo di residui di prodotti fitosanitari",
+    "c": "certifica che la produzione è stata ottenuta in conformità a norme stabilite dai vari OCM",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 349,
+    "testo": "Quale fra i seguenti gruppi di fungicidi ha un maggiore rischio di selezionare ceppi fungini a loro resistenti?",
+    "a": "QoI",
+    "b": "IBE",
+    "c": "Ditiocarbammati",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 350,
+    "testo": "Il fosetil alluminio è un:",
+    "a": "nematocida",
+    "b": "fungicida",
+    "c": "insetticida",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 351,
+    "testo": "Esistono subspecie di Bacillus thuringiensis in grado di contenere le popolazioni di Tetranychus urticæ?",
+    "a": "sì, alcuni ceppi della subspecie kurstaki",
+    "b": "tutti i ceppi della subspecie aiazawai",
+    "c": "no",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 352,
+    "testo": "Le solfoniluree sono una famiglia chimica di",
+    "a": "insetticidi",
+    "b": "diserbanti",
+    "c": "acaricidi",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 353,
+    "testo": "I fungicidi a base di rame sono pericolosi per l’ambiente?",
+    "a": "No, infatti sono autorizzati in agricoltura biologica",
+    "b": "Sì, infatti il rame è una sostanza attiva candidata alla sostituzione",
+    "c": "Danno problemi di fitotossicità solo per i cereali autunno vernini nel caso si accumulino nel terreno",
+    "risposta": "B",
+    "punteggio": 3
+  }
+]

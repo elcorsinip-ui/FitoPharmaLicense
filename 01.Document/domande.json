@@ -1,0 +1,533 @@
+[
+  {
+    "numero": 1,
+    "testo": "Domanda 1",
+    "a": "Sostituire il filtro alla data di scadenza",
+    "b": "Se il filtro non è mai stato usato non è necessario sostituirlo alla data di scadenza",
+    "c": "Verificare la tenuta della maschera alla scadenza del filtro",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 2,
+    "testo": "Domanda 2",
+    "a": "Indicano la classe di appartenenza e nel caso dei filtri antivapori identificano la quantità di contaminante che il filtro non è in grado di adsorbire",
+    "b": "Nei filtri antipolvere  forniscono l'indicazione dei tempi di saturazione del filtro",
+    "c": "Indicano il grado di efficienza e nel caso dei filtri antivapori identificano la capacità filtrante",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 3,
+    "testo": "Domanda 3",
+    "a": "Nessun inconveniente",
+    "b": "Intossicazione acuta o cronica",
+    "c": "Solo lievi disturbi",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 4,
+    "testo": "Domanda 4",
+    "a": "sottoporre i lavoratori a corsi di formazione e informazione e addestramento",
+    "b": "sottoporre i lavoratori a corsi di formazione, informazione e sorveglianza sanitaria",
+    "c": "sottoporre i lavoratori a corsi di formazione, informazione",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 5,
+    "testo": "Domanda 5",
+    "a": "I consigli di prudenza per prevenire gli effetti nocivi conseguenti all’impiego di un prodotto fitosanitario",
+    "b": "Il livello di pericolo di un prodotto fitosanitario",
+    "c": "Il divieto di utilizzare il prodotto in pieno campo",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 6,
+    "testo": "Domanda 6",
+    "a": "No",
+    "b": "Sì, purché si lavi prima dell’uso il tubo aspirante",
+    "c": "Sì, utilizzando tecniche o dispositivi idonei ad evitare la contaminazione della fonte idrica",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 7,
+    "testo": "Domanda 7",
+    "a": "bonificati, custoditi in un deposito temporaneo per un massimo di 20 giorni e smaltiti come rifiuti indifferenziati",
+    "b": "bonificati e inceneriti presso l'azienda",
+    "c": "bonificati e conferiti ad una ditta autorizzata al loro smaltimento",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 8,
+    "testo": "Domanda 8",
+    "a": "A combattere le malattie crittogamiche delle piante coltivate",
+    "b": "Esclusivamente ad eliminare i funghi nelle fungaie a fine ciclo produttivo",
+    "c": "A distruggere le foglie attaccate dal marciume",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 9,
+    "testo": "Domanda 9",
+    "a": "Da un altro agricoltore in caso di necessità",
+    "b": "Esclusivamente da rivenditori autorizzati",
+    "c": "On line anche in assenza del certificato di utilizzatore professionale",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 10,
+    "testo": "Domanda 10",
+    "a": "Sostanze di degradazione del prodotto fitosanitario",
+    "b": "Sostanze estranee formatasi nel processo produttivo o durante la conservazione",
+    "c": "Sostanze che migliorano l’azione della sostanza attiva, favorendone la regolare distribuzione e la persistenza",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 11,
+    "testo": "Domanda 11",
+    "a": "Un registro dove si annotano le date di effettuazione dei trattamenti",
+    "b": "Un registro del contoterzista in cui il contoterzista stesso riporta tutti i trattamenti che ha effettuato nell’anno presso i propri clienti",
+    "c": "Un registro dove vengono annotate tutte le informazioni relative ai trattamenti effettuati durante l’anno su ogni appezzamento o coltura",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 12,
+    "testo": "Domanda 12",
+    "a": "possono essere acquistati presso i rivenditori autorizzati esclusivamente da coloro che possiedono il certificato di abilitazione per utilizzatori non professionali",
+    "b": "possono essere acquistati ovunque e solo dagli utilizzatori non professionali",
+    "c": "possono essere acquistati presso i rivenditori autorizzati sia dagli utilizzatori non professionali che da coloro che possiedono il certificato di abilitazione",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 13,
+    "testo": "Domanda 13",
+    "a": "Dall’organizzazione professionale di categoria o dal commercialista",
+    "b": "Da chi ha effettuato il trattamento",
+    "c": "Da chi ha venduto il prodotto fitosanitario utilizzato per il trattamento",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 14,
+    "testo": "Domanda 14",
+    "a": "Con un teschio nero su ossa incrociate inserite in un quadrato rettangolare di colore giallo-arancio e la scritta “Irritante”",
+    "b": "Con la sola scritta “Nocivo”, senza nessun contrassegno e disegno particolare",
+    "c": "Con un pittogramma a forma di losanga con fondo bianco e bordo rosso contenente il simbolo della persona danneggiata di colore nero e la scritta “pericolo”.",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 15,
+    "testo": "Domanda 15",
+    "a": "L’uso esclusivo dei fattori naturali che limitano l’azione degli agenti nocivi per le colture",
+    "b": "L’uso di prodotti fitosanitari biologici secondo calendari predisposti",
+    "c": "L’uso di fitosanitari di sintesi in tempi e modi stabiliti in base al grado di infestazione e alle condizioni meteorologiche",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 16,
+    "testo": "Domanda 16",
+    "a": "Sì, perché si è sicuri di colpire in tempo l’avversità da combattere",
+    "b": "No, perché non si è certi che l’avversità  sia realmente presente o abbia raggiunto un livello di dannosità per la coltura",
+    "c": "Sì, solo se si usano prodotti fungicidi",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 17,
+    "testo": "Domanda 17",
+    "a": "eccessive sovrapposizioni dei getti",
+    "b": "corrette sovrapposizioni dei getti",
+    "c": "zone non trattate",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 18,
+    "testo": "Domanda 18",
+    "a": "Preventiva: impedisce lo sviluppo dell’infezione",
+    "b": "Curativa: consente di combattere la malattia durante l’incubazione",
+    "c": "Eradicante: blocca lo sviluppo di infezioni già manifeste",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 19,
+    "testo": "Domanda 19",
+    "a": "Sottoporle a lavaggio e destinarle all’alimentazione animale",
+    "b": "Generalmente considerarle rifiuti “speciali” e smaltirle secondo quanto stabilito dalle normative nazionali e locali",
+    "c": "Bruciarle nella confezione originale",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 20,
+    "testo": "Domanda 20",
+    "a": "Sì, basta che sia riportata l’avversità che si vuole combattere",
+    "b": "No, solo per le colture indicate in etichetta",
+    "c": "Può essere impiegato per altre colture solamente dopo aver ottenuto l’autorizzazione da parte del Settore Fitosanitario regionale.",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 21,
+    "testo": "Domanda 21",
+    "a": "Sì, in quanto è un prodotto specifico contro la peronospora",
+    "b": "Sì, anche se si tratta di una coltura frutticola e una orticola",
+    "c": "Solo se riporta in etichetta anche la patata come coltura autorizzata",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 22,
+    "testo": "Domanda 22",
+    "a": "No",
+    "b": "Si",
+    "c": "Dipende dal prodotto ALLEGATO B RILASCIO DEL CERTIFICATO DI ABILITAZIONE PER DISTRIBUTORI DI PRODOTTI FITOSANITARI DOMANDE DEL TEST D'ESAME",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 23,
+    "testo": "Domanda 23",
+    "a": "A controllare o eliminare le erbe infestanti",
+    "b": "A curare le erbe infestanti",
+    "c": "Alla sterilizzazione del suolo",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 24,
+    "testo": "Domanda 24",
+    "a": "Sì, sempre",
+    "b": "No",
+    "c": "Sì, fino ad un massimo del 10% in peso",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 25,
+    "testo": "Domanda 25",
+    "a": "Un concime che ha anche una certa azione insetticida (come il calciocianamide)",
+    "b": "Un fitoregolatore (come l’auxina)",
+    "c": "Un erbicida che si può usare sia sulle colture che in ambiente urbano",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 26,
+    "testo": "Domanda 26",
+    "a": "Precisa se un prodotto è nocivo agli insetti ed acari utili",
+    "b": "Aiuta a determinare la quantità minima utile per combattere le avversità contro cui è registrato",
+    "c": "Per evitare l’insorgenza di fenomeni di resistenza",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 27,
+    "testo": "Domanda 27",
+    "a": "No",
+    "b": "Sì",
+    "c": "No, se sono adulti",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 28,
+    "testo": "Domanda 28",
+    "a": "1,5 litri per 100 litri di acqua",
+    "b": "1,5 litri per 1.000 metri quadrati di terreno",
+    "c": "0,75 litri per 5.000 metri quadrati di terreno",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 29,
+    "testo": "Domanda 29",
+    "a": "No, mai",
+    "b": "Soltanto di prodotti fitosanitari non professionali per piante edibili (PFnPE)",
+    "c": "Soltanto se il dipendente è in possesso di certificato di abilitazione alla vendita",
+    "risposta": "C",
+    "punteggio": 3
+  },
+  {
+    "numero": 30,
+    "testo": "Domanda 30",
+    "a": "Sì, sempre",
+    "b": "No, mai",
+    "c": "Sì, purchè gli alimenti siano confezionati",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 31,
+    "testo": "Domanda 31",
+    "a": "Sì, sempre",
+    "b": "No, mai",
+    "c": "Sì, è possibile",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 32,
+    "testo": "Domanda 32",
+    "a": "lavarli a lungo con acqua e sapone",
+    "b": "strofinarli sull’erba",
+    "c": "farli asciugare all’aria",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 33,
+    "testo": "Domanda 33",
+    "a": "I fungicidi",
+    "b": "Gli erbicidi",
+    "c": "Gli insetticidi",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 34,
+    "testo": "Domanda 34",
+    "a": "Sì",
+    "b": "Solo in stabilimenti che hanno specifiche attrezzature per prodotti chimici ai sensi del D. lgs 78/2018",
+    "c": "Solo in stabilimenti autorizzati per la produzione di prodotti fitosanitari",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 35,
+    "testo": "Domanda 35",
+    "a": "Sì",
+    "b": "No",
+    "c": "No se gli acquirenti sono prevalentemente hobbysti",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 36,
+    "testo": "Domanda 36",
+    "a": "Le frasi di prudenza per prevenire gli effetti nocivi conseguenti all’impiego dei prodotti fitosanitari",
+    "b": "Le frasi di pericolo collegate all’utilizzo del prodotto fitosanitario",
+    "c": "Il divieto di utilizzare il prodotto fitosanitario in pieno campo",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 37,
+    "testo": "Domanda 37",
+    "a": "trainata",
+    "b": "a spalla ad alto volume",
+    "c": "a spalla a basso volume",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 38,
+    "testo": "Domanda 38",
+    "a": "i pavimenti devono essere impermeabili e possibilmente lavabili e non avere inclinazioni eccessive che pregiudichino l’equilibrio del materiale stoccato e delle persone",
+    "b": "deve essere dotato di armadi dotati di mensole assorbenti di idonee dimensioni che permettano una corretta collocazione dei prodotti",
+    "c": "deve poter disporre di rubinetto con acqua fredda e calda",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 39,
+    "testo": "Domanda 39",
+    "a": "Sì, senza limiti di tempo",
+    "b": "Sì, entro il periodo stabilito dal Ministero della Salute",
+    "c": "Sì, senza limiti di tempo ma con l'obbligo di comunicazione al Ministero della Salute ALLEGATO C RILASCIO DEL CERTIFICATO DI ABILITAZIONE ALL’ATTIVITA’ DI CONSULENTE DOMANDE DEL TEST D'ESAME",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 40,
+    "testo": "Domanda 40",
+    "a": "una sanzione penale",
+    "b": "una sanzione amministrativa",
+    "c": "nessuna sanzione se il prodotto fitosanitario viene usato su una coltura riportata in etichetta",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 41,
+    "testo": "Domanda 41",
+    "a": "togliere l’etichetta per facilitare il recupero del materiale di cui è fatto l’imballaggio (plastica, cartone, vetro, etc.)",
+    "b": "lasciare integro l’imballaggio per poter recuperare le informazioni sul contenuto (tracciabilità) ed evitare la dispersione delle sostanze inquinanti nell’ambiente",
+    "c": "ridurre di volume l’imballaggio per diminuire la possibilità di dispersione delle sostanze inquinanti nell’ambiente",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 42,
+    "testo": "Domanda 42",
+    "a": "è responsabile degli stessi fino al momento dell’accettazione da parte dell’impianto di destinazione",
+    "b": "è responsabile degli stessi fino alla consegna alla ditta specializzata per lo smaltimento",
+    "c": "può avvalersi di una ditta specializzata per lo smaltimento e non avere più responsabilità",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 43,
+    "testo": "Domanda 43",
+    "a": "È possibile scaricarla nella vasca dei reflui zootecnici",
+    "b": "Deve essere versata nella miscela preparata per effettuare il trattamento",
+    "c": "È sempre vietato distribuirla nei terreni coltivati",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 44,
+    "testo": "Domanda 44",
+    "a": "Tutti gli insetti che muoiono a seguito di un trattamento insetticida",
+    "b": "Le specie animali e vegetali, terrestri e acquatiche raggiunti dai prodotti con attività sistemica",
+    "c": "Le specie animali e vegetali, terrestri e acquatiche, che possono subire, in modo diretto o indiretto, qualsiasi forma di condizionamento a seguito della distribuzione di un prodotto fitosanitario",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 45,
+    "testo": "Domanda 45",
+    "a": "Sì",
+    "b": "No",
+    "c": "Solamente se c’è acqua per lavarsi",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 46,
+    "testo": "Domanda 46",
+    "a": "Bianco A",
+    "b": "Bianco P",
+    "c": "Marrone A",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 47,
+    "testo": "Domanda 47",
+    "a": "insetti predatori di acari dannosi",
+    "b": "acari predatori di acari dannosi",
+    "c": "insetti predatori di insetti dannosi",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 48,
+    "testo": "Domanda 48",
+    "a": "È un sinonimo di disorientamento sessuale",
+    "b": "È una tecnica che tende a “saturare” l’ambiente con feromoni sessuali",
+    "c": "È una tecnica che crea delle false tracce di feromoni femminili",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 49,
+    "testo": "Domanda 49",
+    "a": "Può essere impiegato solamente a seguito di una prescrizione scritta firmata da un consulente",
+    "b": "No, solo per le colture indicate in etichetta",
+    "c": "Sì, in quanto è un prodotto specifico",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 50,
+    "testo": "Domanda 50",
+    "a": "Sì, solamente sugli animali al pascolo",
+    "b": "No, mai",
+    "c": "Sì, ma solo su prescrizione del veterinario",
+    "risposta": "B",
+    "punteggio": 2
+  },
+  {
+    "numero": 51,
+    "testo": "Domanda 51",
+    "a": "Il residuo massimo di sostanza attiva tollerato sui prodotti agricoli freschi o sulle derrate immesse al consumo",
+    "b": "La quantità massima di prodotto fitosanitario che è possibile riscontrare nelle falde acquifere superficiali",
+    "c": "Il limite massimo di prodotto fitosanitario avanzato alla fine del trattamento che si può scaricare nei corsi d’acqua",
+    "risposta": "A",
+    "punteggio": 2
+  },
+  {
+    "numero": 52,
+    "testo": "Domanda 52",
+    "a": "Quando è capace di penetrare nelle foglie e di traslocare a livello sistemico nel resto della pianta",
+    "b": "Quando è capace di penetrare nelle foglie e di raggiungere la pagina opposta a quella direttamente interessata dal trattamento",
+    "c": "Quando ha una traslocazione esclusivamente basipeta",
+    "risposta": "B",
+    "punteggio": 1
+  },
+  {
+    "numero": 53,
+    "testo": "Domanda 53",
+    "a": "a cono",
+    "b": "a ventaglio",
+    "c": "la portata è la medesima per entrambi",
+    "risposta": "C",
+    "punteggio": 1
+  },
+  {
+    "numero": 54,
+    "testo": "Domanda 54",
+    "a": "Consente di ispezionare il filtro con serbatoio pieno senza perdita di liquido eccetto quello presente all’interno del filtro stesso",
+    "b": "Consente di isolare il filtro dall’ambiente esterno",
+    "c": "Permette di creare un vuoto d’aria necessario per la funzionalità del filtro",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 55,
+    "testo": "Domanda 55",
+    "a": "Marrone",
+    "b": "Grigio",
+    "c": "Verde",
+    "risposta": "A",
+    "punteggio": 1
+  },
+  {
+    "numero": 56,
+    "testo": "Domanda 56",
+    "a": "deve essere sottoposta a controllo funzionale",
+    "b": "deve essere sottoposta a una taratura ogni 4 mesi",
+    "c": "deve essere sottoposta a una taratura settimanale nel periodo di massimo impiego",
+    "risposta": "A",
+    "punteggio": 3
+  },
+  {
+    "numero": 57,
+    "testo": "Domanda 57",
+    "a": "Il registro dei trattamenti può essere compilato dal conto terzista",
+    "b": "Il registro dei trattamenti deve essere sottoscritto dal conto terzista",
+    "c": "Il registro dei trattamenti deve essere conservato presso l’azienda che conduce i terreni",
+    "risposta": "B",
+    "punteggio": 3
+  },
+  {
+    "numero": 58,
+    "testo": "Domanda 58",
+    "a": "usare la dose minima del fungicida aumentando il numero di trattamenti",
+    "b": "usare la dose massima del fungicida diminuendo il numero di trattamenti",
+    "c": "tenere conto della classificazione del fungicida sviluppata dal FRAC",
+    "risposta": "C",
+    "punteggio": 2
+  },
+  {
+    "numero": 59,
+    "testo": "Domanda 59",
+    "a": "No, infatti sono autorizzati in agricoltura biologica",
+    "b": "Sì, infatti il rame è una sostanza attiva candidata alla sostituzione",
+    "c": "Danno problemi di fitotossicità solo per i cereali autunno vernini nel caso si accumulino nel terreno",
+    "risposta": "B",
+    "punteggio": 3
+  }
+]

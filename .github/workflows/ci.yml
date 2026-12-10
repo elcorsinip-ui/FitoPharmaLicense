@@ -1,0 +1,187 @@
+name: CI - Test & Build
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install dependencies
+        working-directory: ./QuizApp
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install pyinstaller pytest
+
+      - name: Run syntax check
+        working-directory: ./QuizApp
+        run: |
+          python -m py_compile main.py
+          python -m py_compile quiz_engine.py
+          python -m py_compile stats_manager.py
+          python -m py_compile parser_pdf.py
+          python -m py_compile pdf_generator.py
+          python -m py_compile gui/main_window.py
+          python -m py_compile gui/widgets.py
+
+      - name: Test PDF generation
+        working-directory: ./QuizApp
+        run: |
+          python -c "
+          from quiz_engine import QuizEngine
+          from pdf_generator import generate_quiz_pdf
+          engine = QuizEngine('data/questions.json')
+          questions = engine.generate_quiz(num_questions=20, min_score=20, max_score=60)
+          pdf_path = generate_quiz_pdf(questions, output_dir='output')
+          print(f'PDF generated: {pdf_path}')
+          import os
+          assert os.path.exists(pdf_path), 'PDF not created'
+          assert os.path.getsize(pdf_path) > 10000, 'PDF too small'
+          print('PDF test PASSED')
+          "
+
+      - name: Test quiz engine
+        working-directory: ./QuizApp
+        run: |
+          python -c "
+          from quiz_engine import QuizEngine, QuizMode
+          engine = QuizEngine('data/questions.json')
+
+          # Test quiz generation
+          questions = engine.generate_quiz(num_questions=20, min_score=20, max_score=60)
+          assert len(questions) == 20, f'Expected 20 questions, got {len(questions)}'
+          total_score = sum(q.punteggio for q in questions)
+          assert 20 <= total_score <= 60, f'Score {total_score} out of range'
+          print(f'Quiz generation: {len(questions)} questions, total score: {total_score}')
+
+          # Test quiz modes
+          engine.set_mode(QuizMode.EXAM)
+          engine.set_mode(QuizMode.TRAINING)
+          engine.set_mode(QuizMode.PRINT)
+          print('Quiz modes: OK')
+
+          # Test question validation
+          q = questions[0]
+          assert q.correct_index in [0, 1, 2], 'Invalid correct index'
+          assert q.is_correct(q.correct_index), 'Correct answer validation failed'
+          assert not q.is_correct((q.correct_index + 1) % 3), 'Wrong answer validation failed'
+          print('Question validation: OK')
+
+          print('All quiz engine tests PASSED')
+          "
+
+      - name: Test stats manager
+        working-directory: ./QuizApp
+        run: |
+          python -c "
+          import tempfile
+          import os
+          from stats_manager import StatisticsManager, QuizRecord
+          from quiz_engine import QuizEngine, Question
+
+          # Use temp file for testing
+          with tempfile.NamedTemporaryFile(mode='w', suffix='.json', delete=False) as f:
+              temp_file = f.name
+
+          try:
+              stats = StatisticsManager(temp_file)
+
+              # Create test record
+              engine = QuizEngine('data/questions.json')
+              questions = engine.generate_quiz(num_questions=5, min_score=5, max_score=15)
+              user_answers = [q.correct_index for q in questions]  # All correct
+
+              record = QuizRecord(
+                  date='2024-01-15T10:30:00',
+                  mode='esame',
+                  num_questions=5,
+                  total_score=sum(q.punteggio for q in questions),
+                  max_possible_score=sum(q.punteggio for q in questions),
+                  correct_count=5,
+                  wrong_count=0,
+                  percentage=100.0,
+                  duration_seconds=300,
+                  answers=[]
+              )
+
+              stats.save_record(record)
+              all_records = stats.get_all_records()
+              assert len(all_records) == 1, 'Record not saved'
+              print(f'Stats save/load: OK ({len(all_records)} records)')
+
+              # Test export CSV
+              csv_path = temp_file.replace('.json', '.csv')
+              stats.export_csv(csv_path)
+              assert os.path.exists(csv_path), 'CSV not created'
+              with open(csv_path, 'r', encoding='utf-8') as f:
+                  content = f.read()
+                  assert 'total_score' in content, 'CSV missing headers'
+              print('CSV export: OK')
+
+              # Test statistics
+              summary = stats.get_summary()
+              assert summary['total_quizzes'] == 1, 'Summary count wrong'
+              assert summary['best_score'] == record.total_score, 'Best score wrong'
+              print('Statistics summary: OK')
+
+              print('All stats manager tests PASSED')
+          finally:
+              if os.path.exists(temp_file):
+                  os.unlink(temp_file)
+              csv_path = temp_file.replace('.json', '.csv')
+              if os.path.exists(csv_path):
+                  os.unlink(csv_path)
+          "
+
+      - name: Build executable (PyInstaller)
+        working-directory: ./QuizApp
+        run: |
+          python build_exe.py
+
+      - name: Verify executable exists
+        working-directory: ./QuizApp
+        run: |
+          ls -la dist/
+          test -f dist/QuizFitoPharma.exe
+          echo "Executable size: $(du -h dist/QuizFitoPharma.exe | cut -f1)"
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: QuizFitoPharma-Windows
+          path: QuizApp/dist/QuizFitoPharma.exe
+          retention-days: 7
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install ruff
+        run: pip install ruff
+      - name: Run ruff lint
+        working-directory: ./QuizApp
+        run: |
+          ruff check . --select=E,F,W,I,UP,B,C4 --ignore=E501
+      - name: Check formatting
+        working-directory: ./QuizApp
+        run: |
+          ruff format --check .
