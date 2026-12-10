@@ -1,0 +1,149 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    QUIZ FITOPHARMA - GUIDA UTILIZZO                          ║
+║                   Applicazione preparazione esame fitosanitari               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+================================================================================
+1. AVVIO RAPIDO (UTENTE FINALE - SENZA PYTHON)
+================================================================================
+
+Doppio click su:
+    dist\QuizFitoPharma.exe
+
+L'applicazione si apre direttamente - NESSUNA installazione richiesta.
+Funziona su Windows 10/11 (64-bit).
+
+================================================================================
+2. AVVIO DA SORGENTE (SVILUPPATORE)
+================================================================================
+
+Prerequisiti:
+  - Python 3.10+ (consigliato: Python Windows Store 3.12)
+  - Dipendenze: pip install -r requirements.txt
+
+Comando:
+    python main.py
+
+Nota: Se usi Python Windows Store, il path completo è:
+    C:\Users\paolo.corsini\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\python.exe main.py
+
+================================================================================
+3. REGOLE DEL QUIZ
+================================================================================
+
+• Database: 173 domande uniche estratte dalle prime 24 pagine del PDF ufficiale
+• Punteggio domande: 1, 2 o 3 punti
+• Quiz: 20 domande casuali (configurabile 10-50)
+• Vincolo punteggio totale: 20-60 punti (configurabile)
+• Ordine risposte: SEMPRE A), B), C) (NO shuffle - fisso come nel PDF)
+• Ordine domande: Casuale (opzione "Mescola ordine domande" attiva di default)
+
+Modalità:
+  📝 ESAME: Risultato mostrato solo alla fine
+  📚 ALLENAMENTO: Feedback immediato dopo ogni risposta
+
+================================================================================
+4. IMPOSTAZIONI CONFIGURABILI (⚙️ Icona ingranaggio)
+================================================================================
+
+| Parametro              | Default | Range           |
+|------------------------|---------|-----------------|
+| Numero domande         | 20      | 10 - 50         |
+| Punteggio minimo quiz  | 20      | 20 - 50         |
+| Punteggio massimo quiz | 60      | 30 - 60         |
+| Mescola ordine domande | ✅ Sì   | On/Off          |
+| Mostra spiegazione     | ✅ Sì   | On/Off          |
+| Tema                   | Scuro   | Scuro / Chiaro  |
+
+================================================================================
+5. STATISTICHE TRACCIATE
+================================================================================
+
+• Totale quiz svolti
+• Punteggio medio e percentuale media
+• Miglior risultato (punteggio e %)
+• Ultimo quiz svolto
+• Conteggio per modalità (Esame vs Allenamento)
+• Export CSV per analisi esterne (pulsante 📤 Esporta CSV)
+
+================================================================================
+6. STRUTTURA FILE PROGETTO
+================================================================================
+
+QuizApp/
+├── main.py                      # Entry point applicazione
+├── parser_pdf.py                # Estrazione domande da PDF (prime 24 pagine)
+├── quiz_engine.py               # Motore quiz: selezione, punteggio, logica
+├── stats_manager.py             # Statistiche: salvataggio JSON, export CSV
+├── build_exe.py                 # Script build PyInstaller (Python)
+├── build_exe.bat                # Script build PyInstaller (Batch Windows)
+├── requirements.txt             # Dipendenze: pymupdf, PySide6
+├── README.md                    # Documentazione completa
+├── GUIDA_UTILIZZO.txt           # Questo file
+├── dist/
+│   └── QuizFitoPharma.exe       # ESEGUIBILE FINALE (~47 MB, standalone)
+├── data/
+│   └── questions.json           # Database 173 domande (generato da parser)
+├── results/
+│   └── quiz_history.json        # Cronologia quiz (creata automaticamente)
+└── gui/
+    ├── __init__.py
+    ├── main_window.py           # Finestra principale (6 schermate stacked)
+    └── widgets.py               # Widget custom: bottoni, card, progress, ecc.
+
+================================================================================
+7. RIGENERARE DATABASE DOMANDE (SE PDF AGGIORNATO)
+================================================================================
+
+1. Sostituisci il PDF in:  ../01.Document/domande_patentini_dd_689_0.pdf
+2. Esegui:
+      python parser_pdf.py
+3. Verifica output: "Domande uniche: XXX"
+4. Ricompila se serve:
+      python build_exe.py
+   oppure doppio click su build_exe.bat
+
+================================================================================
+8. RISOLUZIONE PROBLEMI COMUNI
+================================================================================
+
+| Problema                          | Soluzione                                              |
+|-----------------------------------|--------------------------------------------------------|
+| "DLL load failed" all'avvio       | Usa Python Windows Store (vedi sezione 2)             |
+| ModuleNotFoundError: PySide6      | pip install --force-reinstall PySide6                 |
+| ModuleNotFoundError: statistics   | File rinominato in stats_manager.py (non modificare)  |
+| L'EXE non parte                   | Verifica Windows 10/11 64-bit, antivirus non blocca   |
+| Quiz non genera (punteggio)       | Aumenta range min/max o diminuisci num. domande       |
+
+================================================================================
+9. INFO TECNICHE
+================================================================================
+
+• Linguaggio: Python 3.10+
+• GUI: PySide6 (Qt6) - Tema scuro moderno
+• PDF Parser: pymupdf (fitz) + regex
+• Persistenza: JSON (domande + cronologia)
+• Build: PyInstaller --onefile --windowed
+• Dimensione EXE: ~47 MB
+• Architettura: x64 Windows
+
+================================================================================
+10. CONTATTI / NOTE
+================================================================================
+
+Progetto per uso personale/educativo.
+Il PDF delle domande è proprietà dell'ente certificatore.
+
+Versione: 1.1.0
+Data: Dicembre 2024
+Python: 3.12 (Windows Store)
+GUI: PySide6 6.12.1
+
+Novità v1.1.0:
+- Aggiunto selettore tema (Scuro/Chiaro) in Impostazioni
+- Tema Scuro: sfondo scuro con accenti colorati (originale)
+- Tema Chiaro: sfondo bianco, scritte nere, interfaccia classica
+
+═══════════════════════════════════════════════════════════════════════════════
+FINE GUIDA
+═══════════════════════════════════════════════════════════════════════════════
